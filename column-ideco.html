@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1b28">
+
+<!-- Google アナリティクス（GA4）※測定IDを変えるときは全HTMLを一括置換すること -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EYJYJXQECM"></script>
+<script>
+  /* 事務所内からのアクセスを集計に含めないための仕組み。
+     https://kskac.com/?noga=1 を一度開いた端末は、以後そのブラウザでは計測しない。
+     解除するときは https://kskac.com/?noga=0 を開く。 */
+  (function () {
+    try {
+      var q = window.location.search;
+      if (q.indexOf("noga=1") > -1) localStorage.setItem("kskac-noga", "1");
+      if (q.indexOf("noga=0") > -1) localStorage.removeItem("kskac-noga");
+      if (localStorage.getItem("kskac-noga") === "1") window["ga-disable-G-EYJYJXQECM"] = true;
+    } catch (e) {}
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-EYJYJXQECM");
+</script>
+<title>iDeCoの掛金上限が大きく変わります｜2026年12月のiDeCo改正と所得控除｜日下部税理士事務所（茨城県水戸市）</title>
+<meta name="description" content="2026年12月1日から、iDeCoの掛金上限が引き上げられます。企業年金のない会社員は月2.3万円から月6.2万円へ、自営業の方は月7.5万円へ。加入できる年齢も70歳未満まで広がります。掛金は全額が所得控除になるため、税金がいくら軽くなるのかを、水戸市の税理士が図表でわかりやすく解説します。">
+<link rel="canonical" href="https://kskac.com/column-ideco.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="iDeCoの掛金上限が大きく変わります〜税理士が『2026年12月のiDeCo改正と所得控除』についてわかりやすく解説します〜">
+<meta property="og:description" content="会社員の上限が月2.3万円から月6.2万円へ。掛金は全額が所得控除なので、税率10%の方なら年間の軽減額が約5.5万円から約14.9万円に広がります。">
+<meta property="og:url" content="https://kskac.com/column-ideco.html">
+<meta property="og:site_name" content="日下部税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="日下部税理士事務所 ホームへ">
+      <span class="brand-text">
+        <span class="brand-name">日下部税理士事務所</span>
+        <span class="brand-sub">Kusakabe Tax &amp; Accounting</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <ul class="nav-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li class="has-dropdown">
+          <a href="about.html">事務所紹介 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="about.html#greeting">代表挨拶</a></li>
+            <li><a href="about.html#works">業務案内</a></li>
+            <li><a href="about.html#access">アクセスマップ</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="services.html">サービス・料金 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="service-tax.html">税務・会計顧問</a></li>
+            <li><a href="service-consulting.html">財務コンサルティング</a></li>
+            <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+          </ul>
+        </li>
+        <li><a href="column.html" class="is-active">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">初回相談 無料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" data-en="COLUMN">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="column.html" class="is-active">お知らせ・コラム</a></li>
+          <li aria-current="page">iDeCoの掛金上限が大きく変わります</li>
+        </ol>
+      </nav>
+      <p class="article-meta"><time datetime="2026-11-22">2026.11.22</time> <span class="news-cat">税務・会計</span></p>
+      <h1>iDeCoの掛金上限が大きく変わります<br>〜税理士が『2026年12月のiDeCo改正と所得控除』についてわかりやすく解説します〜</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="col-intro" data-reveal>
+        <p>今回は、2026年12月から変わるiDeCo（個人型確定拠出年金）について解説をしていきます。<br>
+        いちばん大きいのは、毎月出せる掛金の上限が引き上げられることです。企業年金のない会社にお勤めの方なら、<strong>月2.3万円から月6.2万円へ</strong>。およそ2.7倍です。iDeCoの掛金は全額が所得控除になりますから、上限が広がるということは、そのぶん所得税と住民税を減らせる幅も広がるということになります。</p>
+        <p class="ci-lead-in">このコラムを読むと…</p>
+        <div class="col-qbox">
+          <ul>
+          <li>自分はいくらまで出せるようになるんだろう？</li>
+          <li>税金って、実際いくら安くなるの？</li>
+          <li>上限いっぱいまで出したほうが得なんだろうか？</li>
+          </ul>
+        </div>
+        <p>このようなことが理解できるようになります。とても分かりやすく簡潔にまとめましたので、ぜひ最後まで読んでくださいね。</p>
+      </div>
+
+      <nav class="toc" aria-label="目次">
+        <p class="toc-head"><i class="fa-solid fa-list-ul" aria-hidden="true"></i> 目次</p>
+        <ol>
+          <li><a href="#ch1">12月から、上限がおよそ2.7倍になります</a></li>
+          <li><a href="#ch2">iDeCoの強みは「掛金の全額が所得控除」です</a></li>
+          <li><a href="#ch3">お立場ごとに、いくらまで出せるのか</a></li>
+          <li><a href="#ch4">税金は、実際いくら軽くなるのか</a></li>
+          <li><a href="#ch5">ただし、原則60歳まで引き出せません</a></li>
+          <li><a href="#ch6">手続き｜放っておいても上限は上がりません</a></li>
+          <li><a href="#ch7">受け取るときの税金と、小規模企業共済との使い分け</a></li>
+        </ol>
+      </nav>
+
+      <article class="article-body">
+        <h2 id="ch1" class="ch-head"><span class="ch-num" aria-hidden="true">1</span>12月から、上限がおよそ2.7倍になります</h2>
+        <p>iDeCoは、ご自分で掛金を出して運用し、原則60歳以降に年金または一時金として受け取る、私的な年金の制度です。その掛金の上限が、今回大きく引き上げられます。</p>
+
+        <figure class="col-fig col-fig--framed">
+          <svg viewBox="0 0 400 235" role="img" aria-label="企業年金のない会社員のiDeCo掛金上限は、月2.3万円から2026年12月に月6.2万円へ、およそ2.7倍に引き上げられる。">
+            <text x="20" y="24" fill="#16202b" font-size="15" font-weight="700">会社員（企業年金なし）の掛金上限</text>
+
+            <line x1="30" y1="178" x2="375" y2="178" stroke="#b4bfc9" stroke-width="1.5"/>
+
+            <rect x="72" y="134" width="88" height="44" rx="3" fill="#2a6ca6"/>
+            <text x="116" y="124" text-anchor="middle" fill="#1c5c94" font-size="17" font-weight="700">月2.3万円</text>
+            <text x="116" y="198" text-anchor="middle" fill="#16202b" font-size="14">今まで</text>
+
+            <rect x="232" y="60" width="88" height="118" rx="3" fill="#a5442f"/>
+            <text x="276" y="50" text-anchor="middle" fill="#a5442f" font-size="17" font-weight="700">月6.2万円</text>
+            <text x="276" y="198" text-anchor="middle" fill="#16202b" font-size="14">2026年12月から</text>
+
+            <text x="200" y="224" text-anchor="middle" fill="#a5442f" font-size="15" font-weight="700">およそ2.7倍に広がります</text>
+          </svg>
+          <figcaption>図1：企業年金のない会社にお勤めの方の場合。金額としては月に3.9万円ふえます。</figcaption>
+        </figure>
+
+        <p><strong class="em-mark">施行は2026年12月1日。もう来週です。</strong>新しい上限が使えるのは2026年12月分の掛金からで、口座からの引き落としは2027年1月分からになります。</p>
+        <p>なお、加入できる年齢も広がります。これまでは原則65歳未満まででしたが、一定の要件を満たす方は<strong>70歳未満</strong>まで加入できるようになります。定年後も働き続ける方が増えていますので、この点も実務的には大きな変更です。</p>
+
+        <h2 id="ch2" class="ch-head"><span class="ch-num" aria-hidden="true">2</span>iDeCoの強みは「掛金の全額が所得控除」です</h2>
+        <p>そもそも、なぜ上限が広がると税金の話になるのか。iDeCoの税金面でのしくみを整理しておきます。</p>
+        <p>毎月の掛金は、<strong>小規模企業共済等掛金控除</strong>として所得控除の対象になります。ここが生命保険料控除などと決定的に違うところです。生命保険料控除は、いくら保険料を払っても控除額が一定のところで頭打ちになりますが、<strong class="em-mark">iDeCoの掛金は頭打ちになることなく、払った全額がそのまま所得から差し引かれます。</strong></p>
+        <p>たとえば年74.4万円を掛けたなら、74.4万円がまるごと所得から引かれます。所得が減れば、所得税も住民税も減ります。</p>
+        <p>さらに、運用して増えた利益についても、運用している間は税金がかかりません。通常の投資信託などであれば利益に約20%の税金がかかりますので、ここも違いの大きいところです。</p>
+
+        <h2 id="ch3" class="ch-head"><span class="ch-num" aria-hidden="true">3</span>お立場ごとに、いくらまで出せるのか</h2>
+        <p>上限はお立場によって違います。ご自分がどこに当てはまるかをご確認ください。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>お立場</th><th>2026年12月からの掛金上限</th></tr>
+          </thead>
+          <tbody>
+            <tr class="is-total"><th>会社員（企業年金なし）</th><td>月6.2万円（今までは月2.3万円）</td></tr>
+            <tr><th>会社員（企業年金あり）</th><td>月6.2万円から、会社の企業年金の掛金を差し引いた額</td></tr>
+            <tr><th>公務員</th><td>月6.2万円から、共済の掛金相当額を差し引いた額</td></tr>
+            <tr><th>自営業・フリーランス</th><td>月7.5万円（今までは月6.8万円）</td></tr>
+            <tr><th>専業主婦（夫）</th><td>月2.3万円（変わりません）</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>注意していただきたい点を3つ申し上げます。</p>
+        <p>ひとつめ。<strong class="em-red">専業主婦（夫）の方の上限は、月2.3万円のまま変わりません。</strong>「iDeCoの上限が上がった」という話題だけが耳に入ると、ご自分も対象だと思われることがありますが、第3号被保険者の方は据え置きです。そもそも所得税を納めていない方であれば、所得控除による節税の効果もありません。</p>
+        <p>ふたつめ。自営業・フリーランスの方の月7.5万円は、<strong>国民年金基金や国民年金の付加保険料と合算した枠</strong>です。国民年金基金に加入されている方は、その掛金を差し引いた額がiDeCoの上限になります。</p>
+        <p>みっつめ。企業年金のある会社にお勤めの方と公務員の方は、上の表のとおり差し引き計算になりますので、ご自分の上限がいくらなのかは一律には言えません。</p>
+        <p>差し引きの考え方だけ、例でお示しします。勤務先の企業型確定拠出年金に、会社が月2万円を出してくれているとします。この場合のiDeCoの上限は、6.2万円 − 2万円 = <strong>月4.2万円</strong>です。会社が出してくれている額が大きいほど、ご自分で出せる枠は小さくなるという関係になります。ご自分の上限がいくらかは、勤務先の担当部署、共済組合、または加入している金融機関でご確認のうえ、手続きをされると確実です。</p>
+
+        <h2 id="ch4" class="ch-head"><span class="ch-num" aria-hidden="true">4</span>税金は、実際いくら軽くなるのか</h2>
+        <p>では本題です。企業年金のない会社にお勤めで、所得税の税率が10%の方を例にしてみます（住民税は一律10%です）。</p>
+
+        <figure class="col-fig col-fig--framed">
+          <svg viewBox="0 0 400 220" role="img" aria-label="所得税率10%の人が上限いっぱいを掛けた場合、1年間に軽くなる税金は改正前の約5.5万円から改正後は約14.9万円となり、およそ9.4万円ふえる。">
+            <text x="20" y="24" fill="#16202b" font-size="15" font-weight="700">1年間で軽くなる税金（税率10%の場合）</text>
+
+            <text x="30" y="60" fill="#16202b" font-size="14">今まで（年27.6万円を拠出）</text>
+            <rect x="30" y="68" width="105" height="30" rx="3" fill="#2a6ca6"/>
+            <text x="82" y="89" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5.5万円</text>
+
+            <text x="30" y="128" fill="#16202b" font-size="14">12月から（年74.4万円を拠出）</text>
+            <rect x="30" y="136" width="284" height="30" rx="3" fill="#a5442f"/>
+            <text x="172" y="157" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">14.9万円</text>
+
+            <rect x="30" y="180" width="340" height="32" rx="8" fill="#fbeeea" stroke="#a5442f" stroke-width="1.5"/>
+            <text x="200" y="202" text-anchor="middle" fill="#a5442f" font-size="15" font-weight="700">年およそ9.4万円 ふえます</text>
+          </svg>
+          <figcaption>図2：上限いっぱいまで掛けた場合の比較です。掛金が増えれば、軽減額も比例して増えます。</figcaption>
+        </figure>
+
+        <p>所得税率10%の方なら、住民税と合わせて掛金の20%が軽くなる計算です。税率はお一人おひとり違いますので、表にしておきます。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>所得税の税率</th><th>住民税と合わせて</th><th>1年間に軽くなる税金</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>5%</th><td class="num">15%</td><td class="num">約11.2万円</td></tr>
+            <tr class="is-total"><th>10%</th><td class="num">20%</td><td class="num">約14.9万円</td></tr>
+            <tr><th>20%</th><td class="num">30%</td><td class="num">約22.3万円</td></tr>
+            <tr><th>23%</th><td class="num">33%</td><td class="num">約24.6万円</td></tr>
+            <tr><th>33%</th><td class="num">43%</td><td class="num">約32.0万円</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>※年74.4万円（月6.2万円）を掛けた場合です。復興特別所得税は考慮していない概算です。</p>
+        <p><strong class="em-mark">所得税の税率が高い方ほど、軽くなる額は大きくなります。</strong>同じ掛金でも、税率5%の方と33%の方では3倍近い差が出ます。</p>
+        <p>時期についても触れておきます。所得税はその年の年末調整または確定申告で軽くなりますが、<strong>住民税が軽くなるのは翌年6月以降に納める分から</strong>です。2027年中に掛けた分であれば、所得税は2027年分、住民税は2028年度分という形になります。すぐに両方が戻ってくるわけではない点はご承知おきください。</p>
+        <p>そしてもうひとつ、見落とされやすい点をお伝えします。iDeCoの掛金を増やすと、<strong>ふるさと納税で自己負担2,000円に収まる上限額が下がります。</strong>ふるさと納税の上限は住民税の額をもとに決まるため、所得控除で住民税が減れば、その分だけ枠も小さくなるからです。</p>
+        <p>両方を使っている方が、iDeCoを月2.3万円から6.2万円に増やしたまま、ふるさと納税を去年と同じ金額で申し込むと、上限を超えた部分が自己負担になってしまうことがあります。掛金を大きく増やした年は、ふるさと納税の上限額も計算し直してください。</p>
+
+        <h2 id="ch5" class="ch-head"><span class="ch-num" aria-hidden="true">5</span>ただし、原則60歳まで引き出せません</h2>
+        <p>ここまで良い話ばかりを書いてきましたので、正直なところもお伝えします。</p>
+        <p><strong class="em-red">iDeCoに入れたお金は、原則60歳まで引き出せません。</strong>急にお金が必要になっても、途中で解約して取り崩すということが、原則としてできない制度です。</p>
+
+        <figure class="col-fig col-fig--framed">
+          <svg viewBox="0 0 400 230" role="img" aria-label="近いうちに使う予定のあるお金はiDeCoに回さず、老後まで置いておけるお金だけをiDeCoに入れる。iDeCoは原則60歳まで引き出せない。">
+            <rect x="90" y="12" width="220" height="42" rx="8" fill="#1f4f7a"/>
+            <text x="200" y="30" text-anchor="middle" fill="#ffffff" font-size="14">そのお金、10年以内に</text>
+            <text x="200" y="47" text-anchor="middle" fill="#ffffff" font-size="14">使う予定はありますか？</text>
+
+            <line x1="200" y1="54" x2="200" y2="66" stroke="#b4bfc9" stroke-width="2"/>
+            <line x1="105" y1="66" x2="295" y2="66" stroke="#b4bfc9" stroke-width="2"/>
+            <line x1="105" y1="66" x2="105" y2="88" stroke="#b4bfc9" stroke-width="2"/>
+            <line x1="295" y1="66" x2="295" y2="88" stroke="#b4bfc9" stroke-width="2"/>
+
+            <text x="80" y="84" text-anchor="end" fill="#a5442f" font-size="14" font-weight="700">ある</text>
+            <text x="320" y="84" fill="#1c5c94" font-size="14" font-weight="700">ない</text>
+
+            <rect x="18" y="88" width="172" height="62" rx="6" fill="#fbeeea" stroke="#a5442f" stroke-width="1.5"/>
+            <text x="104" y="110" text-anchor="middle" fill="#a5442f" font-size="15" font-weight="700">iDeCoに回さない</text>
+            <text x="104" y="130" text-anchor="middle" fill="#16202b" font-size="14">教育費・住宅・</text>
+            <text x="104" y="146" text-anchor="middle" fill="#16202b" font-size="14">事業の資金など</text>
+
+            <rect x="210" y="88" width="172" height="62" rx="6" fill="#eef4fa" stroke="#2a6ca6" stroke-width="1.5"/>
+            <text x="296" y="110" text-anchor="middle" fill="#1c5c94" font-size="15" font-weight="700">iDeCoの出番</text>
+            <text x="296" y="130" text-anchor="middle" fill="#16202b" font-size="14">老後まで置いて</text>
+            <text x="296" y="146" text-anchor="middle" fill="#16202b" font-size="14">おけるお金</text>
+
+            <rect x="18" y="166" width="364" height="44" rx="8" fill="#fbeeea" stroke="#a5442f" stroke-width="1.5"/>
+            <text x="200" y="186" text-anchor="middle" fill="#a5442f" font-size="15" font-weight="700">iDeCoは原則60歳まで引き出せません</text>
+            <text x="200" y="204" text-anchor="middle" fill="#16202b" font-size="14">上限を上げる前に、手元の資金をご確認ください</text>
+          </svg>
+          <figcaption>図3：節税額の大きさだけで決めないことが、いちばんの注意点です。</figcaption>
+        </figure>
+
+        <p>上限が月6.2万円に広がったからといって、全員が6.2万円にすべきだということではありません。お子さんの教育費、住宅の頭金、事業の運転資金。近いうちに必要になるお金まで回してしまうと、かえって生活や商売が苦しくなります。</p>
+        <p>とくに事業をされている方は、手元の資金に余裕があるかどうかを先に確かめてください。節税額が年20万円でも、資金が足りなくなって借入をすることになれば、本末転倒です。</p>
+        <p>もうひとつ。iDeCoは運用する制度ですので、<strong>選んだ商品によっては元本を下回ることもあります。</strong>どの商品で運用するかは金融機関とご相談いただく分野で、私たち税理士がお答えできるのは税金の部分です。そこは正直に申し上げておきます。</p>
+        <p>手数料のこともお伝えしておきます。iDeCoには、加入するときの手数料と、毎月かかる手数料があります。金額は金融機関によって差がありますので、口座を開く前にお比べください。掛金が少額の方ほど、手数料の負担する割合は相対的に重くなります。もっとも、所得控除による軽減額のほうが手数料よりずっと大きくなることが通常ですので、<strong>所得税を納めている方であれば、手数料を理由にためらう必要はあまりありません。</strong>注意が必要なのは、所得税がかかっていない方です。その場合は掛金の控除による恩恵がなく、手数料だけが出ていくことになります。</p>
+
+        <h2 id="ch6" class="ch-head"><span class="ch-num" aria-hidden="true">6</span>手続き｜放っておいても上限は上がりません</h2>
+        <p>意外と見落とされがちなのですが、<strong class="em-red">掛金を増やすには、ご自分で変更の手続きをする必要があります。</strong>12月になったら自動的に上限まで上がる、ということはありません。加入している金融機関に申し出てください。</p>
+        <p>次に、控除を受けるための手続きです。掛金の払い方によって変わります。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>掛金の払い方</th><th>控除を受けるための手続き</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>給与から天引き（会社員）</th><td>会社が年末調整で処理します。原則ご自身の手続きは不要です</td></tr>
+            <tr><th>自分の口座から引き落とし（会社員）</th><td>払込証明書を保険料控除申告書に添えて会社へ提出します</td></tr>
+            <tr><th>自営業・フリーランス</th><td>確定申告で控除を受けます</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>ご自分の口座から払っている方には、国民年金基金連合会から<strong>小規模企業共済等掛金払込証明書</strong>が届きます。これを年末調整の書類に添えて提出します。毎年秋ごろに届きますので、年末調整の書類と一緒に保管しておかれるとよいと思います。</p>
+        <p>年末調整で出しそびれてしまっても、<strong>確定申告をすれば控除は受けられます。</strong>証明書をなくしてしまった場合も、加入先の金融機関を通じて再発行を依頼できますので、あきらめないでください。</p>
+
+        <h2 id="ch7" class="ch-head"><span class="ch-num" aria-hidden="true">7</span>受け取るときの税金と、小規模企業共済との使い分け</h2>
+        <p>最後に、見落とされやすい点をお伝えします。iDeCoは、<strong>受け取るときには税金がかかります。</strong></p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>受け取り方</th><th>税金の扱い</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>一時金（まとめて）</th><td>退職所得として扱われます</td></tr>
+            <tr><th>年金（分割）</th><td>公的年金等の雑所得として扱われます</td></tr>
+            <tr><th>組み合わせ</th><td>それぞれの部分に上の扱いが適用されます</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>退職所得も公的年金等の雑所得も、それぞれ大きな控除がありますので、結果的に税金がかからないことも多くあります。ただし、<strong>勤務先からの退職金を受け取る予定がある方</strong>は注意が必要です。受け取る時期や順番によって、退職所得控除の使える枠が変わり、税額が違ってくる場合があるためです。</p>
+        <p><strong class="em-mark">受け取るときの税金まで考えて、はじめて損得が決まります。</strong>「掛けるときに安くなったから終わり」ではありません。</p>
+        <p>受け取り始める時期についても、知っておいていただきたい決まりがあります。iDeCoを60歳から受け取るには、加入していた期間などを通算して<strong>10年以上</strong>必要です。これが足りない場合、受け取り始められる年齢が段階的に後ろへずれます。50代から始められる方は、60歳ちょうどには受け取れない可能性があるということです。今回の改正で70歳未満まで加入できるようになりましたので、長く働く予定の方にとっては、むしろ条件を満たしやすくなったとも言えます。</p>
+        <p>なお、個人事業主や会社の役員の方には、iDeCoとは別に<strong>小規模企業共済</strong>という選択肢もあります。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>比べるところ</th><th>iDeCo</th><th>小規模企業共済</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>使える方</th><td>広く個人の方</td><td>個人事業主・会社の役員など</td></tr>
+            <tr><th>掛金の上限</th><td>お立場により月2.3万〜7.5万円</td><td>月1,000円〜7万円</td></tr>
+            <tr><th>税の扱い</th><td>全額が所得控除</td><td>全額が所得控除</td></tr>
+            <tr><th>受け取る時期</th><td>原則60歳から</td><td>廃業・退任などのとき</td></tr>
+            <tr><th>両方使えるか</th><td colspan="2">併用できます</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>どちらも掛金が全額所得控除になる点は同じですが、お金を受け取れるきっかけが違います。小規模企業共済は廃業や退任のときに受け取れますので、事業をたたむ時期がiDeCoより早く来る可能性のある方には、こちらのほうが合うこともあります。事業の資金繰りと相談しながら、どちらにいくら回すかをお決めいただくのがよいと思います。</p>
+        <p>今回の内容を整理します。</p>
+        <ul>
+          <li>2026年12月から、企業年金のない会社員の上限は<strong>月2.3万円から月6.2万円</strong>へ、自営業の方は月7.5万円へ広がります</li>
+          <li>専業主婦（夫）の方は<strong>月2.3万円で据え置き</strong>です</li>
+          <li>掛金は全額が所得控除。税率10%の方なら、年およそ14.9万円の軽減になります</li>
+          <li>原則60歳まで引き出せません。近いうちに使うお金は回さないでください</li>
+          <li>上限を上げるには、金融機関での変更手続きが必要です</li>
+        </ul>
+        <p>当事務所では、<strong>初回のご相談（約60分）を無料</strong>でお受けしています。源泉徴収票または直近の確定申告書をお持ちいただければ、御社・ご家庭の税率に当てはめて、いくら掛けるとどれだけ税金が変わるかを試算してお見せできます。ふるさと納税や小規模企業共済との組み合わせについても、あわせてご相談ください。</p>
+
+        <p class="article-note">※本記事は一般的な解説であり、2026年11月時点の情報に基づいています。軽減額は前提を単純化した概算で、復興特別所得税は考慮していません。実際の税額はほかの所得や控除によって異なります。企業年金のある会社にお勤めの方、公務員の方、国民年金基金に加入されている方の上限は、差し引き計算により個別に決まります。ご自分の上限額、加入要件の細部、運用商品の選択については、勤務先・共済組合・加入先の金融機関またはiDeCo公式サイト（国民年金基金連合会）でご確認ください。運用商品に関する助言は税理士の業務ではありません。</p>
+      </article>
+
+      <div class="article-cta">
+        <h2>「いくら掛けると、いくら安くなるの？」を試算します</h2>
+        <p>源泉徴収票または直近の確定申告書をお持ちいただければ、ご自身の税率に当てはめて軽減額を計算してお見せします。初回のご相談（約60分）は無料です。</p>
+        <a class="btn btn-accent btn-lg" href="contact.html"><i class="fa-solid fa-paper-plane"></i> 初回無料相談はこちら</a>
+      </div>
+      <aside class="related" aria-labelledby="related-head" data-reveal>
+        <h2 class="related-head" id="related-head">あわせて読みたいコラム</h2>
+        <ul class="related-list">
+          <li>
+            <a href="column-nencho.html">
+              <span class="related-meta"><time datetime="2026-10-26">2026.10.26</time><span class="news-cat">税務・会計</span></span>
+              <span class="related-title">令和8年分の年末調整はここが変わります　〜税理士が『基礎控除104万円と178万円の目安』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-neage.html">
+              <span class="related-meta"><time datetime="2026-11-15">2026.11.15</time><span class="news-cat">税務・会計</span></span>
+              <span class="related-title">最低賃金1,136円、あなたの会社はいくら値上げすれば吸収できますか　〜税理士が『人件費の上昇と値上げの考え方』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-shikinguri.html">
+              <span class="related-meta"><time datetime="2026-08-02">2026.08.02</time><span class="news-cat">税務・会計</span></span>
+              <span class="related-title">黒字なのに、お金が足りません　〜税理士が『利益と現金のズレ』と納税資金の備え方を解説します〜</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+      <p class="article-back"><a href="column.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> お知らせ・コラム一覧へ戻る</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand-text"><span class="brand-name">日下部税理士事務所</span></span>
+      </a>
+      <p class="footer-desc">茨城県水戸市に根ざした、税理士による提案型の事務所です。</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">メニュー</h2>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">事務所紹介</a></li>
+        <li><a href="services.html">サービス・料金</a></li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">サービス</h2>
+      <ul>
+        <li><a href="service-tax.html">税務・会計顧問</a></li>
+        <li><a href="service-consulting.html">財務コンサルティング</a></li>
+        <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">事務所情報</h2>
+      <address class="footer-address">
+        〒311-4151<br>
+        茨城県水戸市姫子1丁目820-6<br>
+        ヴィラエスポワールⅠ 1F<br>
+        <a href="tel:029-215-9400">TEL：029-215-9400</a><br>
+        <span>FAX：029-215-9477</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <small>&copy; <span id="year">2026</span> 日下部税理士事務所</small>
+      <small>茨城県水戸市の税理士事務所</small>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "iDeCoの掛金上限が大きく変わります〜税理士が『2026年12月のiDeCo改正と所得控除』についてわかりやすく解説します〜",
+  "description": "2026年12月1日からiDeCoの掛金上限が引き上げられます。企業年金のない会社員は月2.3万円から月6.2万円へ、自営業は月7.5万円へ。掛金は全額が所得控除になるため、税率10%の方なら年およそ14.9万円の軽減になります。",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "inLanguage": "ja",
+  "author": { "@type": "AccountingService", "name": "日下部税理士事務所", "url": "https://kskac.com/" },
+  "publisher": { "@type": "AccountingService", "name": "日下部税理士事務所", "url": "https://kskac.com/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://kskac.com/column-ideco.html" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kskac.com/" },
+    { "@type": "ListItem", "position": 2, "name": "お知らせ・コラム", "item": "https://kskac.com/column.html" },
+    { "@type": "ListItem", "position": 3, "name": "iDeCoの掛金上限が大きく変わります", "item": "https://kskac.com/column-ideco.html" }
+  ]
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
