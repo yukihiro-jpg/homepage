@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1b28">
+
+<!-- Google アナリティクス（GA4）※測定IDを変えるときは全HTMLを一括置換すること -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EYJYJXQECM"></script>
+<script>
+  /* 事務所内からのアクセスを集計に含めないための仕組み。
+     https://kskac.com/?noga=1 を一度開いた端末は、以後そのブラウザでは計測しない。
+     解除するときは https://kskac.com/?noga=0 を開く。 */
+  (function () {
+    try {
+      var q = window.location.search;
+      if (q.indexOf("noga=1") > -1) localStorage.setItem("kskac-noga", "1");
+      if (q.indexOf("noga=0") > -1) localStorage.removeItem("kskac-noga");
+      if (localStorage.getItem("kskac-noga") === "1") window["ga-disable-G-EYJYJXQECM"] = true;
+    } catch (e) {}
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-EYJYJXQECM");
+</script>
+<title>相続した土地を売るなら、3年10か月以内が有利です｜相続税の取得費加算の特例｜日下部税理士事務所（茨城県水戸市）</title>
+<meta name="description" content="相続した土地を売ると、利益に所得税・住民税がかかります。相続税を払った方が3年10か月以内に売れば、払った相続税の一部を取得費に上乗せでき、税金が軽くなります。期限の数え方、具体例での税額比較、使えない場合や空き家の3,000万円控除との関係まで、水戸市の税理士が図表でわかりやすく解説します。">
+<link rel="canonical" href="https://kskac.com/column-shutokuhi.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="相続した土地を売るなら、3年10か月以内が有利です〜税理士が『相続税の取得費加算の特例』についてわかりやすく解説します〜">
+<meta property="og:description" content="同じ土地を同じ値段で売っても、売る時期だけで税金が約79万円変わる例があります。期限は相続税の申告期限から3年です。">
+<meta property="og:url" content="https://kskac.com/column-shutokuhi.html">
+<meta property="og:site_name" content="日下部税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="日下部税理士事務所 ホームへ">
+      <span class="brand-text">
+        <span class="brand-name">日下部税理士事務所</span>
+        <span class="brand-sub">Kusakabe Tax &amp; Accounting</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <ul class="nav-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li class="has-dropdown">
+          <a href="about.html">事務所紹介 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="about.html#greeting">代表挨拶</a></li>
+            <li><a href="about.html#works">業務案内</a></li>
+            <li><a href="about.html#access">アクセスマップ</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="services.html">サービス・料金 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="service-tax.html">税務・会計顧問</a></li>
+            <li><a href="service-consulting.html">財務コンサルティング</a></li>
+            <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+          </ul>
+        </li>
+        <li><a href="column.html" class="is-active">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">初回相談 無料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" data-en="COLUMN">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="column.html" class="is-active">お知らせ・コラム</a></li>
+          <li aria-current="page">相続した土地を売るなら、3年10か月以内が有利です</li>
+        </ol>
+      </nav>
+      <p class="article-meta"><time datetime="2026-12-07">2026.12.07</time> <span class="news-cat">相続・相続対策</span></p>
+      <h1>相続した土地を売るなら、3年10か月以内が有利です<br>〜税理士が『相続税の取得費加算の特例』についてわかりやすく解説します〜</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="col-intro" data-reveal>
+        <p>今回は、相続税の取得費加算の特例について解説をしていきます。<br>
+        相続した土地を売ると、売れた利益に対して所得税と住民税がかかります。少し前に相続税を払ったばかりなのに、同じ土地でまた税金です。この負担を軽くするために用意されているのがこの特例なのですが、<strong>使える期間が決まっています</strong>。それが「相続から3年10か月以内」です。</p>
+        <p class="ci-lead-in">このコラムを読むと…</p>
+        <div class="col-qbox">
+          <ul>
+          <li>親から相続した土地を売ったら、税金はいくらかかるんだろう？</li>
+          <li>売るのが早いか遅いかで、本当に税金が変わるの？</li>
+          <li>うちの場合、いつまでに売ればいいんだろう？</li>
+          </ul>
+        </div>
+        <p>このようなことが理解できるようになります。とても分かりやすく簡潔にまとめましたので、ぜひ最後まで読んでくださいね。</p>
+      </div>
+
+      <nav class="toc" aria-label="目次">
+        <p class="toc-head"><i class="fa-solid fa-list-ul" aria-hidden="true"></i> 目次</p>
+        <ol>
+          <li><a href="#ch1">相続した土地を売ると、また税金がかかります</a></li>
+          <li><a href="#ch2">「3年10か月」はいつまでのことか</a></li>
+          <li><a href="#ch3">結局いくら変わるのか｜具体例で計算します</a></li>
+          <li><a href="#ch4">使えない場合・効果が小さい場合</a></li>
+          <li><a href="#ch5">売るかどうか迷っている方へ｜今からできること</a></li>
+        </ol>
+      </nav>
+
+      <article class="article-body">
+        <h2 id="ch1" class="ch-head"><span class="ch-num" aria-hidden="true">1</span>相続した土地を売ると、また税金がかかります</h2>
+        <p>土地や建物を売って利益が出ると、その利益（譲渡所得）に所得税と住民税がかかります。相続した土地も例外ではありません。</p>
+        <p>利益の計算は、売れた金額から「買ったときの値段（取得費）」と「売るためにかかった費用（譲渡費用）」を差し引いて行います。相続した土地の場合、取得費は<strong>亡くなった方が買ったときの値段</strong>を引き継ぎます。何十年も前に買った土地であれば、取得費は今の値段に比べてとても低く、利益が大きく出やすいのです。買ったときの値段が分からない場合は、売れた金額の5%を取得費とみなします（概算取得費）。</p>
+        <p>そうすると、同じ土地に対して、相続のときに相続税、売ったときに所得税と住民税と、短い期間に二度税金がかかることになります。</p>
+        <p>そこで設けられているのが、<strong>相続税の取得費加算の特例</strong>です。<strong class="em-mark">相続税を払った人が一定の期間内に相続した財産を売った場合、払った相続税のうちその財産に対応する部分を、取得費に上乗せできる制度です。</strong>取得費が増えれば利益が減り、その分だけ所得税と住民税が少なくなります。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>項目</th><th>内容</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>使える人</th><td>相続や遺贈で財産を取得し、<strong>相続税を納めた人</strong></td></tr>
+            <tr><th>対象の財産</th><td>相続税の対象となった財産（土地・建物・株式など）</td></tr>
+            <tr><th>売る期限</th><td>相続開始の翌日から、相続税の申告期限の翌日以後3年を経過する日まで</td></tr>
+            <tr><th>上乗せできる額</th><td>払った相続税のうち、売った財産に対応する部分（利益の額が上限）</td></tr>
+            <tr class="is-total"><th>手続き</th><td>売った年の確定申告で、計算明細書を付けて申告する</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2 id="ch2" class="ch-head"><span class="ch-num" aria-hidden="true">2</span>「3年10か月」はいつまでのことか</h2>
+        <p>相続税の申告期限は、亡くなったことを知った日の翌日から10か月です。この特例は、そこからさらに3年、合わせて<strong>おおむね3年10か月</strong>の間に売った場合に使えます。</p>
+
+        <figure class="col-fig col-fig--framed">
+          <svg viewBox="0 0 400 215" role="img" aria-label="令和7年5月20日に亡くなった場合、相続税の申告期限は令和8年3月20日、特例を使って売れる期限は令和11年3月20日。合わせておよそ3年10か月。">
+            <text x="20" y="24" fill="#16202b" font-size="15" font-weight="700">令和7年5月20日に亡くなった場合</text>
+
+            <rect x="30" y="64" width="340" height="24" rx="4" fill="#dce5ee"/>
+            <rect x="30" y="64" width="72" height="24" rx="4" fill="#9fb8d0"/>
+            <line x1="32" y1="56" x2="32" y2="96" stroke="#16202b" stroke-width="3"/>
+            <line x1="102" y1="56" x2="102" y2="96" stroke="#1c5c94" stroke-width="3"/>
+            <line x1="368" y1="56" x2="368" y2="96" stroke="#a5442f" stroke-width="3"/>
+
+            <text x="66" y="81" text-anchor="middle" fill="#16202b" font-size="14">10か月</text>
+            <text x="235" y="81" text-anchor="middle" fill="#16202b" font-size="14">3年</text>
+
+            <text x="32" y="48" text-anchor="start" fill="#16202b" font-size="14" font-weight="700">相続</text>
+            <text x="102" y="48" text-anchor="start" fill="#1c5c94" font-size="14" font-weight="700">申告期限</text>
+            <text x="368" y="48" text-anchor="end" fill="#a5442f" font-size="14" font-weight="700">売る期限</text>
+
+            <text x="32" y="114" text-anchor="start" fill="#16202b" font-size="14">R7.5.20</text>
+            <text x="120" y="114" text-anchor="start" fill="#1c5c94" font-size="14">R8.3.20</text>
+            <text x="368" y="114" text-anchor="end" fill="#a5442f" font-size="14">R11.3.20</text>
+
+            <rect x="30" y="128" width="340" height="52" rx="8" fill="#fbeeea" stroke="#a5442f" stroke-width="1.5"/>
+            <text x="200" y="151" text-anchor="middle" fill="#a5442f" font-size="17" font-weight="700">合わせて およそ3年10か月</text>
+            <text x="200" y="171" text-anchor="middle" fill="#16202b" font-size="14">この間に売れば特例が使えます</text>
+
+            <text x="30" y="204" fill="#5a6774" font-size="14">※申告期限前に売った場合も対象です</text>
+          </svg>
+          <figcaption>図1：期限は「亡くなった日」からではなく、相続税の申告期限から3年です。</figcaption>
+        </figure>
+
+        <p>たとえば令和7年5月20日に亡くなられた場合、相続税の申告期限は令和8年3月20日です。特例を使って売れる期限は、その3年後の<strong>令和11年3月20日</strong>になります。</p>
+        <p>ここで気をつけていただきたいのが、「売った日」がいつになるかです。土地の売買では、契約をした日と、代金を受け取って引き渡した日がずれるのが普通です。税金のうえでは<strong>原則として引き渡しの日</strong>が売った日になりますが、<strong>契約の日</strong>を選んで申告することもできます。期限ぎりぎりで、引き渡しが期限後になりそうな場合は、契約日を基準にすれば間に合うことがあります。</p>
+        <p>なお、相続税の申告前に売った場合も、この特例は使えます。相続税の納税資金をつくるために土地を早めに売るのは、よくあるケースです。</p>
+
+        <h2 id="ch3" class="ch-head"><span class="ch-num" aria-hidden="true">3</span>結局いくら変わるのか｜具体例で計算します</h2>
+        <p>上乗せできる金額は、次の式で計算します。</p>
+        <p style="text-align:center;"><strong>その人が払った相続税 × 売った財産の相続税評価額 ÷ その人が相続した財産の合計</strong></p>
+        <p>払った相続税のうち、売った土地の分だけを上乗せする、というイメージです。具体例で見てみましょう。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>前提</th><th>内容</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>相続人</th><td>長男・次男の2人（遺産1億2,000万円を半分ずつ）</td></tr>
+            <tr><th>長男が相続した財産</th><td>土地4,000万円（相続税評価額）＋預金2,000万円＝6,000万円</td></tr>
+            <tr><th>長男が払った相続税</th><td class="num">580万円</td></tr>
+            <tr><th>土地の売却額</th><td class="num">5,000万円</td></tr>
+            <tr><th>取得費</th><td>買った値段が分からないため、売却額の5%＝250万円</td></tr>
+            <tr><th>譲渡費用</th><td>仲介手数料・測量費など 180万円</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>このとき、取得費に上乗せできる相続税は、<strong>580万円 × 4,000万円 ÷ 6,000万円 ＝ 約387万円</strong>です。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>計算</th><th>特例なし（期限後に売却）</th><th>特例あり（期限内に売却）</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>売却額</th><td class="num">5,000万円</td><td class="num">5,000万円</td></tr>
+            <tr><th>取得費（概算）</th><td class="num">−250万円</td><td class="num">−250万円</td></tr>
+            <tr><th>相続税の上乗せ</th><td class="num">−</td><td class="num">−387万円</td></tr>
+            <tr><th>譲渡費用</th><td class="num">−180万円</td><td class="num">−180万円</td></tr>
+            <tr><th>利益（譲渡所得）</th><td class="num">4,570万円</td><td class="num">4,183万円</td></tr>
+            <tr class="is-total"><th>所得税・住民税（20.315%）</th><td class="num">約928万円</td><td class="num">約850万円</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <figure class="col-fig col-fig--framed">
+          <svg viewBox="0 0 400 230" role="img" aria-label="土地を売ったときの所得税と住民税。特例なしは約928万円、特例ありは約850万円で、約79万円少なくなる。">
+            <text x="20" y="24" fill="#16202b" font-size="15" font-weight="700">売ったときの所得税・住民税</text>
+
+            <line x1="35" y1="182" x2="380" y2="182" stroke="#b4bfc9" stroke-width="1.5"/>
+
+            <rect x="80" y="50" width="90" height="132" rx="3" fill="#8a97a3"/>
+            <text x="125" y="122" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">約928万円</text>
+            <text x="125" y="202" text-anchor="middle" fill="#16202b" font-size="14">期限後に売却</text>
+
+            <rect x="230" y="61" width="90" height="121" rx="3" fill="#2a6ca6"/>
+            <text x="275" y="128" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">約850万円</text>
+            <text x="275" y="202" text-anchor="middle" fill="#16202b" font-size="14">期限内に売却</text>
+
+            <text x="200" y="224" text-anchor="middle" fill="#a5442f" font-size="15" font-weight="700">売る時期だけで、約79万円の差</text>
+          </svg>
+          <figcaption>図2：同じ土地を同じ値段で売っても、期限の内か外かで税金が変わります。</figcaption>
+        </figure>
+
+        <p>同じ土地を同じ5,000万円で売っても、<strong class="em-mark">3年10か月以内に売るだけで、税金が約79万円少なくなります。</strong>目安としては「売った土地にかかった相続税の約2割が戻ってくる」と考えていただくと分かりやすいと思います（387万円 × 20.315% ≒ 79万円）。</p>
+        <p>なお、この計算は前提を単純化した例です。実際の金額は、取得費が分かるかどうか、相続した財産の内容、所得税の端数処理などによって変わります。</p>
+
+        <h2 id="ch4" class="ch-head"><span class="ch-num" aria-hidden="true">4</span>使えない場合・効果が小さい場合</h2>
+        <p>便利な特例ですが、どなたにも大きな効果があるわけではありません。正直にお伝えしておきます。</p>
+
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>こんな場合</th><th>どうなるか</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>相続税がかからなかった</th><td>使えません（上乗せする相続税がないため）</td></tr>
+            <tr><th>期限を過ぎてから売った</th><td>使えません</td></tr>
+            <tr><th>払った相続税が少ない</th><td>効果も小さくなります</td></tr>
+            <tr><th>小規模宅地等の特例で評価を下げた土地</th><td>下げた後の評価額で計算するため、上乗せ額は小さくなります</td></tr>
+            <tr><th>利益がほとんど出ない</th><td>上乗せできるのは利益の額までです</td></tr>
+            <tr class="is-total"><th>空き家の3,000万円控除を使う</th><td>どちらか一方しか使えません</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p>いちばん多いのは、1行目のケースです。<strong class="em-red">相続税の基礎控除の範囲内で、相続税を払っていない方は、この特例を使えません。</strong>相続人が2人であれば、遺産が4,200万円以下なら相続税はかかりませんので、その場合は売る時期で税金は変わりません。</p>
+        <p>また、亡くなった方がお一人で住んでいたご実家を売る場合は、<strong>被相続人の居住用財産（空き家）の3,000万円特別控除</strong>が使えることがあります。この控除と取得費加算の特例は、どちらか一方を選ぶことになります。多くの場合は3,000万円控除のほうが有利ですが、建物の耐震基準などの要件がありますので、両方を計算して比べることが大切です。</p>
+
+        <h2 id="ch5" class="ch-head"><span class="ch-num" aria-hidden="true">5</span>売るかどうか迷っている方へ｜今からできること</h2>
+        <p>「いずれ売るつもりだけど、まだ決めていない」という方こそ、期限を意識していただきたいと思います。</p>
+        <p>土地は、売ると決めてからお金が入るまでに時間がかかります。不動産会社への相談、境界の確認や測量、買い手探し、契約、引き渡しと進めると、半年から1年程度かかることも珍しくありません。共有で相続した土地であれば、共有者全員の同意も必要です。<strong class="em-red">「期限の直前に売りに出せば間に合う」とは考えないでください。</strong></p>
+        <p>まずは、次の3つを確かめておくことをおすすめします。</p>
+        <ul>
+          <li><strong>特例の期限はいつか。</strong>相続税の申告書の控えで申告期限を確認し、3年を足します</li>
+          <li><strong>売ったら税金はいくらか。</strong>取得費が分かる書類（売買契約書など）が残っていれば探しておきます</li>
+          <li><strong>特例でいくら変わるか。</strong>相続税申告書の数字があれば、上乗せできる額を計算できます</li>
+        </ul>
+        <p>そして、この特例は自動では適用されません。売った年の翌年の確定申告で、「相続財産の取得費に加算される相続税の計算明細書」を付けて申告する必要があります。相続税の申告をした税理士と、売却の申告をする税理士が違うと、この特例が見落とされることもありますので、ご注意ください。</p>
+        <p>今回の内容を整理します。</p>
+        <ul>
+          <li>相続した土地を売ると、利益に所得税・住民税がかかります</li>
+          <li>相続税を払った人が<strong>3年10か月以内</strong>に売れば、払った相続税の一部を取得費に上乗せできます</li>
+          <li>目安として、売った土地にかかった相続税の約2割が戻ってきます</li>
+          <li>相続税がかからなかった方、期限を過ぎてから売った方は使えません</li>
+          <li>空き家の3,000万円控除とは選択になるため、両方の計算が必要です</li>
+        </ul>
+        <p>当事務所では、<strong>初回のご相談（約60分）を無料</strong>でお受けしています。相続税の申告書の控えをお持ちいただければ、特例の期限と、売った場合のおおよその税額をその場でお伝えできます。</p>
+
+        <p class="article-note">※本記事は一般的な解説であり、2026年12月時点の情報に基づいています。計算例は前提を単純化した概算で、所得税の端数処理などは省略しています。実際の税額は個別の事情によって異なりますので、適用にあたっては当事務所または税務署にご確認ください。</p>
+      </article>
+
+      <div class="article-cta">
+        <h2>「売るなら、いつまでに？」からご相談ください</h2>
+        <p>相続税の申告書の控えをお持ちいただければ、特例の期限と売った場合の税額の目安をお伝えします。初回のご相談（約60分）は無料です。</p>
+        <a class="btn btn-accent btn-lg" href="contact.html"><i class="fa-solid fa-paper-plane"></i> 初回無料相談はこちら</a>
+      </div>
+      <aside class="related" aria-labelledby="related-head" data-reveal>
+        <h2 class="related-head" id="related-head">あわせて読みたいコラム</h2>
+        <ul class="related-list">
+          <li>
+            <a href="column-touki.html">
+              <span class="related-meta"><time datetime="2026-12-07">2026.11.09</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">親の家の名義、そのままにしていませんか？　〜税理士が『相続登記の義務化』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-kyoyu.html">
+              <span class="related-meta"><time datetime="2026-05-20">2026.05.20</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">共有取得による遺産分割の注意点を理解しよう　〜税理士が『共有取得』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-shokibo.html">
+              <span class="related-meta"><time datetime="2026-08-02">2026.08.02</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">親を自分の家に引き取って介護したら、実家の8割引きが使えませんでした　〜税理士が『小規模宅地等の特例と介護』を実例で解説します〜</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+      <p class="article-back"><a href="column.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> お知らせ・コラム一覧へ戻る</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand-text"><span class="brand-name">日下部税理士事務所</span></span>
+      </a>
+      <p class="footer-desc">茨城県水戸市に根ざした、税理士による提案型の事務所です。</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">メニュー</h2>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">事務所紹介</a></li>
+        <li><a href="services.html">サービス・料金</a></li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">サービス</h2>
+      <ul>
+        <li><a href="service-tax.html">税務・会計顧問</a></li>
+        <li><a href="service-consulting.html">財務コンサルティング</a></li>
+        <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">事務所情報</h2>
+      <address class="footer-address">
+        〒311-4151<br>
+        茨城県水戸市姫子1丁目820-6<br>
+        ヴィラエスポワールⅠ 1F<br>
+        <a href="tel:029-215-9400">TEL：029-215-9400</a><br>
+        <span>FAX：029-215-9477</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <small>&copy; <span id="year">2026</span> 日下部税理士事務所</small>
+      <small>茨城県水戸市の税理士事務所</small>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "相続した土地を売るなら、3年10か月以内が有利です〜税理士が『相続税の取得費加算の特例』についてわかりやすく解説します〜",
+  "description": "相続税を払った方が3年10か月以内に相続した土地を売れば、払った相続税の一部を取得費に上乗せできます。期限の数え方、具体例での税額比較、使えない場合まで解説します。",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "inLanguage": "ja",
+  "author": { "@type": "AccountingService", "name": "日下部税理士事務所", "url": "https://kskac.com/" },
+  "publisher": { "@type": "AccountingService", "name": "日下部税理士事務所", "url": "https://kskac.com/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://kskac.com/column-shutokuhi.html" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kskac.com/" },
+    { "@type": "ListItem", "position": 2, "name": "お知らせ・コラム", "item": "https://kskac.com/column.html" },
+    { "@type": "ListItem", "position": 3, "name": "相続した土地を売るなら、3年10か月以内が有利です", "item": "https://kskac.com/column-shutokuhi.html" }
+  ]
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
