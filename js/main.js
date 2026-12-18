@@ -136,6 +136,19 @@
         var p2 = range("p2-date", "p2-start", "p2-end");
         setHidden("ご希望日時", p2 ? p1 + "　／　第2希望：" + p2 : p1);
 
+        // 効果測定用：どこから来て、どのページを見てから問い合わせたか
+        try {
+          var entry = JSON.parse(sessionStorage.getItem("kskac-entry") || "{}");
+          var prev = "";
+          if (document.referrer && document.referrer.indexOf(location.host) > -1) {
+            prev = new URL(document.referrer).pathname;
+          }
+          setHidden("流入元",
+            "参照元：" + (entry.ref || "直接・不明") +
+            "　／　最初のページ：" + (entry.page || "不明") +
+            "　／　直前のページ：" + (prev || "不明"));
+        } catch (_) {}
+
         // 相続シミュレーションの試算結果があれば、お問い合わせ内容の先頭にまとめる
         var calc = byId("calc-result-field");
         if (calc) {
@@ -215,6 +228,21 @@
       page_path: window.location.pathname
     });
   });
+
+  /* --- 効果測定：このタブで最初に開いたページと参照元を覚えておく ------------
+     お問い合わせ送信時に hidden 項目「流入元」へ入れる（例：参照元 chatgpt.com）。
+     保存先は sessionStorage（タブを閉じれば消える）。使えない環境では何もしない。 */
+  try {
+    if (!sessionStorage.getItem("kskac-entry")) {
+      var ref = "";
+      if (document.referrer && document.referrer.indexOf(location.host) === -1) {
+        ref = new URL(document.referrer).hostname;
+      }
+      var utm = new URLSearchParams(location.search).get("utm_source");
+      if (utm) ref = ref ? ref + "（utm_source=" + utm + "）" : "utm_source=" + utm;
+      sessionStorage.setItem("kskac-entry", JSON.stringify({ ref: ref, page: location.pathname }));
+    }
+  } catch (_) {}
 
   /* --- フッターの年号を自動更新 --- */
   var yearEl = document.getElementById("year");

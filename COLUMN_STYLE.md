@@ -11,7 +11,10 @@
 
 ## 記事の構成（この順番）
 
-1. **ページ見出し**（`.page-hero`）… パンくず、日付＋カテゴリ、`<h1>`
+1. **ページ見出し**（`.page-hero`）… パンくず、日付＋カテゴリ、`<h1>`、執筆者（`.article-author`）
+   - 執筆者は `<h1>` の直後に次の1行を置く（全記事共通・変更しない）
+     `<p class="article-author">執筆：<a href="about.html#daihyo">代表税理士 日下部 幸広</a>（税理士登録番号 第142800号）</p>`
+   - Article構造化データの `author` は事務所ではなく人物（`"@type": "Person"`, `"@id": "https://kskac.com/about.html#daihyo"`）にする
 2. **冒頭のごあいさつ**（`.col-intro`）… ★下記のとおり必ず入れる
 3. **目次**（`.toc`）
 4. **本文**（`.article-body`）… 4〜5章。各章は `<h2 class="ch-head">`

@@ -1785,6 +1785,8 @@ a.news-item:hover::after { color: var(--color-accent); transform: translate(3px,
 }
 .access-tel { text-align: center; margin-top: 1.5rem; font-size: 1.05rem; color: var(--color-body); line-height: 1.9; }
 .access-tel a { font-weight: 700; }
+.access-area { max-width: 46rem; margin: 1rem auto 0; text-align: center; font-size: .95rem; color: var(--color-body); line-height: 1.9; }
+.access-area strong { color: var(--color-ink); margin-right: .2em; }
 
 /* --- 送信完了（thanks）ページ --- */
 .thanks-card {
@@ -2809,3 +2811,8 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
   .related-list a { padding: .8rem 1.9rem .8rem .85rem; }
   .related-title { font-size: .9rem; }
 }
+
+/* 記事の執筆者（ページ見出しの帯の中） */
+.article-author { margin-top: .9rem; font-size: .85rem; color: rgba(255,255,255,.72); }
+.article-author a { color: #fff; text-decoration: underline; text-underline-offset: .2em; text-decoration-color: rgba(255,255,255,.4); }
+.article-author a:hover { text-decoration-color: #fff; }

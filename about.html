@@ -114,7 +114,7 @@
       </div>
 
       <!-- 代表プロフィール -->
-      <div class="profile" data-reveal>
+      <div class="profile" id="daihyo" data-reveal>
         <figure class="profile-figure profile-figure--cut">
           <img src="assets/hero.webp" alt="代表税理士 日下部幸広" width="845" height="1600" loading="lazy">
         </figure>
@@ -148,7 +148,7 @@
   <section class="section section--alt">
     <div class="container container--narrow">
       <h2 class="bar-head" data-reveal>税理士紹介</h2>
-      <div class="profile profile--noimg" data-reveal>
+      <div class="profile profile--noimg" id="ayako" data-reveal>
         <p class="profile-name-line">日下部 彩子 <span>Kusakabe Ayako</span></p>
         <div class="profile-body">
           <table class="info-table">
@@ -212,6 +212,7 @@
       </div>
       <p class="access-tel" data-reveal>〒311-4151　茨城県水戸市姫子1丁目820-6　ヴィラエスポワールⅠ 1F<br>
         TEL：<a href="tel:029-215-9400">029-215-9400</a>　FAX：029-215-9477</p>
+      <p class="access-area" data-reveal><strong>対応地域</strong>　水戸市・ひたちなか市・那珂市・笠間市・小美玉市・常陸大宮市・茨城町・大洗町・城里町など県央地域の市町村を中心に、茨城県内であればできる限り対応いたします。オンライン（Google Meet）でのご相談も承ります。</p>
     </div>
   </section>
 
@@ -264,6 +265,49 @@
   </div>
 </footer>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kskac.com/about.html#daihyo",
+      "name": "日下部 幸広",
+      "alternateName": "Kusakabe Yukihiro",
+      "jobTitle": "代表税理士",
+      "url": "https://kskac.com/about.html#daihyo",
+      "image": "https://kskac.com/assets/hero.webp",
+      "worksFor": { "@id": "https://kskac.com/#office" },
+      "memberOf": { "@type": "Organization", "name": "関東信越税理士会 水戸支部" },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "国家資格", "name": "税理士（登録番号 第142800号）" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "国家資格", "name": "行政書士" },
+        { "@type": "EducationalOccupationalCredential", "name": "認定経営革新等支援機関（ID：106908000601）" }
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "東京理科大学" }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kskac.com/about.html#ayako",
+      "name": "日下部 彩子",
+      "alternateName": "Kusakabe Ayako",
+      "jobTitle": "税理士",
+      "url": "https://kskac.com/about.html#ayako",
+      "worksFor": { "@id": "https://kskac.com/#office" },
+      "memberOf": { "@type": "Organization", "name": "関東信越税理士会 水戸支部" },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "国家資格", "name": "税理士（登録番号 第126350号）" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "国家資格", "name": "行政書士" }
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "法政大学" }
+      ]
+    }
+  ]
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

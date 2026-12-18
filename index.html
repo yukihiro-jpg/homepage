@@ -59,6 +59,7 @@
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
+  "@id": "https://kskac.com/#office",
   "name": "日下部税理士事務所",
   "image": "https://kskac.com/favicon.svg",
   "url": "https://kskac.com/",
@@ -73,7 +74,18 @@
     "streetAddress": "姫子1丁目820-6 ヴィラエスポワールⅠ 1F",
     "addressCountry": "JP"
   },
-  "areaServed": "茨城県水戸市および県央エリア",
+  "areaServed": [
+    { "@type": "City", "name": "茨城県水戸市" },
+    { "@type": "City", "name": "茨城県ひたちなか市" },
+    { "@type": "City", "name": "茨城県那珂市" },
+    { "@type": "City", "name": "茨城県笠間市" },
+    { "@type": "City", "name": "茨城県小美玉市" },
+    { "@type": "City", "name": "茨城県常陸大宮市" },
+    { "@type": "City", "name": "茨城県茨城町" },
+    { "@type": "City", "name": "茨城県大洗町" },
+    { "@type": "City", "name": "茨城県城里町" },
+    { "@type": "State", "name": "茨城県" }
+  ],
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
@@ -83,10 +95,16 @@
   "description": "茨城県水戸市の税理士事務所。税務・会計顧問、財務コンサルティング、相続税申告・相続対策に対応。初回相談（約60分）無料。事前予約で平日20時まで・土日祝も対応。Google Meetによるオンライン相談可、敷地内に駐車場あり。",
   "founder": {
     "@type": "Person",
+    "@id": "https://kskac.com/about.html#daihyo",
+    "url": "https://kskac.com/about.html#daihyo",
     "name": "日下部 幸広",
     "jobTitle": "代表税理士",
     "hasCredential": ["税理士", "行政書士", "認定経営革新等支援機関（ID：106908000601）"]
   },
+  "employee": [
+    { "@id": "https://kskac.com/about.html#daihyo" },
+    { "@id": "https://kskac.com/about.html#ayako" }
+  ],
   "knowsAbout": [
     "相続税申告", "相続対策", "生前贈与", "事業承継", "自社株評価", "農地の相続",
     "小規模宅地等の特例", "書面添付制度", "法人税務顧問", "個人事業主の税務顧問",
@@ -345,6 +363,7 @@
           loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       <p class="access-tel" data-reveal>TEL：<a href="tel:029-215-9400">029-215-9400</a>　FAX：029-215-9477</p>
+      <p class="access-area" data-reveal><strong>対応地域</strong>　水戸市・ひたちなか市・那珂市・笠間市・小美玉市・常陸大宮市・茨城町・大洗町・城里町など県央地域の市町村を中心に、茨城県内であればできる限り対応いたします。オンライン（Google Meet）でのご相談も承ります。</p>
     </div>
   </section>
 

@@ -201,6 +201,20 @@
             </div>
           </div>
 
+          <div class="field field--full">
+            <label>当事務所を知ったきっかけ<span class="opt" data-label="任意"></span></label>
+            <div class="radio-group">
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="Googleなどの検索"> Googleなどの検索</label>
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="ChatGPT・GeminiなどのAI"> ChatGPT・GeminiなどのAI</label>
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="Googleマップ"> Googleマップ</label>
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="コラム記事"> コラム記事</label>
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="知人・取引先からのご紹介"> 知人・取引先からのご紹介</label>
+              <label class="radio"><input type="radio" name="知ったきっかけ" value="その他"> その他</label>
+            </div>
+          </div>
+          <!-- 効果測定用：最初に開いたページと参照元、直前に見ていたページ（送信時にJSが値を入れる／画面には出ない） -->
+          <input type="hidden" name="流入元">
+
           <!-- シミュレーション結果（概算相続税シミュレーターから遷移したときだけ表示・自動反映） -->
           <div class="field field--full calc-result-wrap" id="calc-result-wrap" hidden>
             <label for="calc-result-field">シミュレーション結果<span class="opt" data-label="自動反映"></span></label>
