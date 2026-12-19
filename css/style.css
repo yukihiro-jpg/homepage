@@ -2825,3 +2825,8 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 /* 上場株式の計算ツール：結果の文言が長いので折り返す */
 .stock-calc .calc-row .clabel { flex: 1 1 auto; min-width: 6em; }
 .stock-calc #sc-out-price { white-space: normal; text-align: right; }
+
+/* 参考資料（公的資料へのリンク一覧） */
+.ref-list { margin-top: .8rem; display: grid; gap: .45rem; font-size: .92rem; color: var(--color-body); }
+.ref-list li { position: relative; padding-left: 1.1rem; line-height: 1.7; }
+.ref-list li::before { content: ""; position: absolute; left: .2rem; top: .75em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--color-primary); }
