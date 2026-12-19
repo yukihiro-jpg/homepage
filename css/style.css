@@ -2840,3 +2840,9 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 .topic-links .tl-title { display: block; font-weight: 700; color: var(--color-primary); font-size: 1.02rem; }
 .topic-links .tl-desc { display: block; margin-top: .3rem; font-size: .88rem; line-height: 1.7; color: var(--color-muted); }
 .topic-links a > i { position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%); color: var(--color-primary); }
+
+/* 専門サービスページ（inheritance-*.html）の表：文章の多い表なのでスマホで横にはみ出さないようにする */
+.spec-page .col-table-wrap .col-table { min-width: 0; }
+.spec-page .col-table td { text-align: left; }
+.spec-page .col-table td.num { text-align: right; }
+.spec-page .col-table tbody th { width: 36%; }

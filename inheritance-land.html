@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1b28">
+
+<!-- Google アナリティクス（GA4）※測定IDを変えるときは全HTMLを一括置換すること -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EYJYJXQECM"></script>
+<script>
+  /* 事務所内からのアクセスを集計に含めないための仕組み。
+     https://kskac.com/?noga=1 を一度開いた端末は、以後そのブラウザでは計測しない。
+     解除するときは https://kskac.com/?noga=0 を開く。 */
+  (function () {
+    try {
+      var q = window.location.search;
+      if (q.indexOf("noga=1") > -1) localStorage.setItem("kskac-noga", "1");
+      if (q.indexOf("noga=0") > -1) localStorage.removeItem("kskac-noga");
+      if (localStorage.getItem("kskac-noga") === "1") window["ga-disable-G-EYJYJXQECM"] = true;
+    } catch (e) {}
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-EYJYJXQECM");
+</script>
+<title>土地・不動産の相続税評価｜路線価・倍率・小規模宅地等の特例｜日下部税理士事務所（茨城県水戸市）</title>
+<meta name="description" content="自宅・農地・山林・駐車場・アパートの敷地など、土地・不動産を含む相続税申告を代表税理士が直接担当します。不整形地・がけ地・地積規模の大きな宅地などの補正、小規模宅地等の特例、現地確認と役所調査、料金まで。茨城県水戸市・ひたちなか市など県央地域に対応。">
+<link rel="canonical" href="https://kskac.com/inheritance-land.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="土地・不動産の相続税評価｜日下部税理士事務所">
+<meta property="og:description" content="同じ土地でも、確かめ方しだいで評価額は何倍も変わります。補正と小規模宅地等の特例を、現地確認のうえで検討します。">
+<meta property="og:url" content="https://kskac.com/inheritance-land.html">
+<meta property="og:site_name" content="日下部税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="日下部税理士事務所 ホームへ">
+      <span class="brand-text">
+        <span class="brand-name">日下部税理士事務所</span>
+        <span class="brand-sub">Kusakabe Tax &amp; Accounting</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <ul class="nav-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li class="has-dropdown">
+          <a href="about.html">事務所紹介 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="about.html#greeting">代表挨拶</a></li>
+            <li><a href="about.html#works">業務案内</a></li>
+            <li><a href="about.html#access">アクセスマップ</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="services.html" class="is-active" aria-current="page">サービス・料金 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="service-tax.html">税務・会計顧問</a></li>
+            <li><a href="service-consulting.html">財務コンサルティング</a></li>
+            <li><a href="service-inheritance.html" class="is-active" aria-current="page">相続税申告・相続対策</a></li>
+          </ul>
+        </li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">初回相談 無料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="spec-page">
+  <section class="page-hero" data-en="LAND">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="services.html">サービス・料金</a></li>
+          <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+          <li aria-current="page">土地・不動産の相続</li>
+        </ol>
+      </nav>
+      <h1>土地・不動産の相続税評価</h1>
+    </div>
+  </section>
+
+  <!-- ページ内の目次（追従） -->
+  <nav class="page-toc" aria-label="ページ内の目次">
+    <div class="container page-toc-inner">
+      <span class="page-toc-label"><i class="fa-solid fa-list-ul" aria-hidden="true"></i> 目次</span>
+      <a href="#consult">ご相談内容</a>
+      <a href="#pitfalls">起きやすい問題</a>
+      <a href="#hyoka">評価の方法</a>
+      <a href="#model">モデルケース</a>
+      <a href="#cases">実際のご相談</a>
+      <a href="#support">当事務所の対応</a>
+      <a href="#fee">料金</a>
+      <a href="#land-faq">よくある質問</a>
+    </div>
+  </nav>
+
+  <!-- ============ 導入 ============ -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="svc-intro" data-reveal>
+        <p><strong>「うちは土地しかないから、相続税が心配」「この土地は、いったいいくらと見られるのだろう」</strong>——相続税の申告で、評価額が最も大きく変わるのが土地です。同じ土地でも、形や傾斜、道路とのつき方、使われ方をどこまで確かめるかによって、評価額が何倍も違うことがあります。</p>
+        <p>当事務所では、ご自宅・農地・山林・駐車場・アパートの敷地など、土地・不動産を含む相続税申告を、<strong>代表税理士 <a href="about.html#daihyo">日下部 幸広</a> が直接担当</strong>します。机の上の計算だけで終わらせず、土地を実際に確かめたうえで評価します。</p>
+        <p>水戸市・ひたちなか市・那珂市・笠間市・小美玉市・常陸大宮市・茨城町・大洗町・城里町など県央地域の市町村を中心に、茨城県内であればできる限り対応いたします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ご相談内容 ============ -->
+  <section class="section section--alt" id="consult">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CONSULT" data-reveal>
+        <span class="eyebrow">ご相談内容</span>
+        <h2 class="section-title">こんなご相談に対応しています</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">土地がいくつもあり、どこに何があるのか把握しきれていない</span></li>
+        <li><span class="ttl">広い土地、傾斜のある土地、形がいびつな土地がある</span></li>
+        <li><span class="ttl">田畑・山林・駐車場・資材置場など、宅地以外の土地がある</span></li>
+        <li><span class="ttl">アパートや貸家、人に貸している土地がある</span></li>
+        <li><span class="ttl">自宅の土地に「小規模宅地等の特例（8割減）」が使えるか分からない</span></li>
+        <li><span class="ttl">相続した土地を、売るか持ち続けるか、誰が引き継ぐかで迷っている</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 起きやすい問題 ============ -->
+  <section class="section" id="pitfalls">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="PITFALLS" data-reveal>
+        <span class="eyebrow">注意点</span>
+        <h2 class="section-title">土地の相続で起きやすい問題</h2>
+        <p class="section-lead">土地の評価は、確かめた分だけ正確になります。確かめなかった分は、たいてい高めの評価になります。</p>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>起きやすいこと</th><th>なぜ問題になるのか</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>「路線価 × 面積」で計算を終えてしまう</th><td>形がいびつ、間口が狭い、崖がある、道路に接していない、面積が特に広いといった事情があれば、評価を下げる補正ができます。検討しなければ、そのぶん評価は高いままです</td></tr>
+          <tr><th>登記簿の面積をそのまま使う</th><td>土地は実際の面積で評価します。古い登記簿の面積と実際の面積が違うことは珍しくありません</td></tr>
+          <tr><th>小規模宅地等の特例の要件を確かめずに分け方を決める</th><td>自宅の土地の8割減は、誰が引き継ぐか、申告期限まで住み続けるか、亡くなる前にどこで暮らしていたかで、使えるかどうかが変わります</td></tr>
+          <tr><th>遺産分割がまとまらないまま申告期限を迎える</th><td>小規模宅地等の特例は、原則として分け方が決まっていることが前提です。未分割のまま申告すると、いったんは特例を使わずに納税することになります</td></tr>
+          <tr><th>「とりあえず兄弟で共有」にする</th><td>売るにも貸すにも全員の同意が必要になり、次の相続で共有者が増えていきます。特例の使える範囲が狭まることもあります</td></tr>
+          <tr class="is-total"><th>私道や共有持分、未登記の建物を見落とす</th><td>固定資産税の課税明細書に載らないもの、別の市町村にあるものは漏れやすく、後から税務調査で指摘されることがあります</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>土地の漏れを防ぐには、固定資産税の課税明細書に加えて、市町村の窓口で「名寄帳」を取り寄せるのが確実です。その市町村の中にある、亡くなった方名義の不動産が一覧で分かります。</p>
+    </div>
+  </section>
+
+  <!-- ============ 評価の方法 ============ -->
+  <section class="section section--alt" id="hyoka">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="VALUATION" data-reveal>
+        <span class="eyebrow">評価の方法</span>
+        <h2 class="section-title">土地の種類ごとの評価方法</h2>
+        <p class="section-lead">相続税の計算では、財産評価基本通達という国税庁の定めに従って評価します。</p>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>土地の種類</th><th>評価の方法</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>宅地（路線価地域）</th><td>道路ごとに国税庁が定めた路線価をもとに、奥行や形などの補正をして面積を掛けます</td></tr>
+          <tr><th>宅地（倍率地域）</th><td>固定資産税評価額に、地域ごとに国税庁が定めた倍率を掛けます</td></tr>
+          <tr><th>地積規模の大きな宅地</th><td>水戸市など三大都市圏以外では、原則1,000㎡以上の宅地で一定の地域にあるものは、面積に応じた補正率で評価を下げます</td></tr>
+          <tr><th>アパート・貸家の敷地（貸家建付地）</th><td>自分で使っている場合の評価額から、借地権割合 × 借家権割合 × 賃貸割合 の分を差し引きます。空室があると減額が小さくなります</td></tr>
+          <tr><th>田・畑（農地）</th><td>純農地・中間農地は固定資産税評価額 × 倍率。市街地農地は宅地とした場合の価額から造成費を差し引くなどして評価し、市街地周辺農地はその80%で評価します</td></tr>
+          <tr><th>駐車場・資材置場など（雑種地）</th><td>状況の似た付近の土地の価額をもとに、位置や形の違いを考慮して評価します（倍率が定められた地域では倍率方式）</td></tr>
+          <tr class="is-total"><th>小規模宅地等の特例（評価の後の減額）</th><td>要件を満たせば、自宅の土地は330㎡まで80%、事業用の土地は400㎡まで80%、貸付用の土地は200㎡まで50%を減額します</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>茨城県内では、市街地は路線価地域、郊外は倍率地域というように、同じ市町村の中でも評価の方式が分かれます。ご自宅は路線価、田畑や山林は倍率というように、1つの相続の中で両方が出てくることもよくあります。</p>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">評価を下げる補正の主なもの</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>土地の事情</th><th>使える補正</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>形がいびつ</th><td>不整形地補正</td></tr>
+            <tr><th>間口が狭い・奥に細長い</th><td>間口狭小補正・奥行長大補正</td></tr>
+            <tr><th>崖や急な斜面がある</th><td>がけ地補正</td></tr>
+            <tr><th>道路に接していない</th><td>無道路地としての評価</td></tr>
+            <tr><th>面積が特に広い</th><td>地積規模の大きな宅地の評価</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="svc-text">これらは組み合わせて使えます。ただし、使えるかどうかは土地を実際に見て、図面や役所の資料と照らし合わせなければ判断できません。</p>
+      </div>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">参考資料（国税庁）</h3>
+        <ul class="ref-list">
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/01.htm#a-7_2" target="_blank" rel="noopener">財産評価基本通達 7-2 評価単位</a>・<a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/01.htm#a-8" target="_blank" rel="noopener">8 地積</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/02.htm#a-13" target="_blank" rel="noopener">13 路線価方式</a>・<a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/04.htm#a-21" target="_blank" rel="noopener">21 倍率方式</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/03.htm#a-20" target="_blank" rel="noopener">20〜20-7 不整形地・地積規模の大きな宅地・無道路地・がけ地等の評価</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/05.htm#a-26" target="_blank" rel="noopener">26 貸家建付地の評価</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/08.htm#a-34" target="_blank" rel="noopener">34〜40-3 農地の評価</a>・<a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/16.htm#a-82" target="_blank" rel="noopener">82 雑種地の評価</a></li>
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4124.htm" target="_blank" rel="noopener">タックスアンサー No.4124 小規模宅地等の特例</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ モデルケース ============ -->
+  <section class="section" id="model">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="MODEL CASE" data-reveal>
+        <span class="eyebrow">モデルケース</span>
+        <h2 class="section-title">ご自宅の土地の評価は、こう変わります</h2>
+        <p class="section-lead">仮の数字によるモデルケースです。実際のお客様の事例ではありません。</p>
+      </div>
+      <p class="svc-text" data-reveal>路線価が1㎡あたり10万円の道路に面した、300㎡のご自宅の土地。形がいびつで、不整形地補正（補正率0.90）が使えるとします。亡くなった方と同居していたお子さんが引き継ぎ、申告期限まで住み続ける場合です。</p>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>計算の段階</th><th>評価額</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>路線価 10万円 × 300㎡</th><td class="num">3,000万円</td></tr>
+          <tr><th>不整形地補正（× 0.90）</th><td class="num">2,700万円</td></tr>
+          <tr><th>小規模宅地等の特例（330㎡まで80%減）</th><td class="num">−2,160万円</td></tr>
+          <tr class="is-total"><th>相続税の計算に入る金額</th><td class="num">540万円</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>「路線価 × 面積」の3,000万円と比べると、5分の1以下です。<strong>補正を検討するか、特例を使える分け方にするかで、相続税の計算に入る金額はここまで変わります。</strong>なお、実際の計算では奥行価格補正などが加わり、補正率も土地ごとに異なります。</p>
+    </div>
+  </section>
+
+  <!-- ============ 実際のご相談 ============ -->
+  <section class="section section--alt" id="cases">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CASES" data-reveal>
+        <span class="eyebrow">実際のご相談</span>
+        <h2 class="section-title">当事務所に寄せられたご相談から</h2>
+        <p class="section-lead">ご相談者が特定されないよう、地域と金額は伏せています。</p>
+      </div>
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">3つの事務所で、評価額の見立てが10倍以上違った土地</h3>
+        <p class="svc-text">広く、傾斜のあるご自宅の土地でした。先に2つの事務所の無料相談で評価額の見立てを聞かれていましたが、当事務所の見立てはその10分の1以下。決め手は、国土地理院の地図で確かめた高低差と、面積の広さでした。正式にご依頼をいただいた後、現地を歩いて測量図と照らし合わせ、役所で用途地域や道路の状況を確認したところ、評価額はさらに下がりました。</p>
+        <p class="svc-text"><a href="column-tochi.html">詳しくはコラム「同じ土地なのに評価額の見立てが10倍以上違いました」へ</a></p>
+      </div>
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">介護のために親を引き取ったら、実家の8割減が使えなかった</h3>
+        <p class="svc-text">介護施設が見つからず、息子さんがお父様をご自分の家に引き取って介護されていました。お父様が亡くなった時点で、実家は「亡くなった方が住んでいた家」ではなくなっていたため、実家の土地に小規模宅地等の特例を使うことはできませんでした。老人ホーム等に入所した場合の救済規定も、子の家での介護は対象外です。</p>
+        <p class="svc-text"><a href="column-shokibo.html">詳しくはコラム「親を自分の家に引き取って介護したら、実家の8割引きが使えませんでした」へ</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 当事務所の対応 ============ -->
+  <section class="section" id="support">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="SUPPORT" data-reveal>
+        <span class="eyebrow">当事務所の対応</span>
+        <h2 class="section-title">当事務所の対応内容と特徴</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">代表税理士が、ご相談から申告まで直接担当します</span><span class="desc">土地の確認も、評価も、ご家族へのご説明も、同じ税理士が行います。</span></li>
+        <li><span class="ttl">土地を実際に確かめてから評価します</span><span class="desc">現地を歩いて測量図と照らし合わせ、役所で用途地域や道路の状況を確認します。高低差は国土地理院の地図でも確かめます。</span></li>
+        <li><span class="ttl">評価を下げられる補正を、一つずつ検討します</span><span class="desc">不整形地・間口狭小・がけ地・無道路地・地積規模の大きな宅地などを組み合わせて検討します。</span></li>
+        <li><span class="ttl">小規模宅地等の特例を、分け方とあわせて検討します</span><span class="desc">どの土地に、誰が引き継ぐ形で特例を使うと有利かを、遺産分割の案ごとに比べます。</span></li>
+        <li><span class="ttl">農地・山林・雑種地・貸家の敷地にも対応します</span><span class="desc">倍率地域の土地、市街地農地、アパートの敷地など、宅地以外の評価も行います。</span></li>
+      </ul>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">税理士が判断するポイント</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>場面</th><th>判断のポイント</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>評価の単位</th><td>登記上の1筆ごとではなく、利用の単位ごとに評価します。自宅と貸家が同じ敷地にある場合などは、分けて評価します</td></tr>
+            <tr><th>特例を使う土地の選び方</th><td>特例の対象になる土地が複数ある場合、1㎡あたりの評価額が高い土地に使うと減額が大きくなります。限度面積の組み合わせも考えます</td></tr>
+            <tr><th>誰が引き継ぐか</th><td>特例の要件、その後の住まい方、二次相続での評価をあわせて考えます。配偶者が引き継ぐと特例は使いやすい一方、次の相続で再び課税されます</td></tr>
+            <tr><th>共有にするかどうか</th><td>共有は、すぐに売る予定がある場合などに限るべきだと考えています。管理や次の相続まで見据えて決めます</td></tr>
+            <tr class="is-total"><th>相続後に売る予定</th><td>相続税の申告期限から3年以内に売れば、払った相続税の一部を取得費に加算できます。一方で、特例の要件として申告期限まで持ち続けることが必要な場合があり、売る時期の調整が大切です</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 料金 ============ -->
+  <section class="section section--alt" id="fee">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="FEE" data-reveal>
+        <span class="eyebrow">料金</span>
+        <h2 class="section-title">料金とご相談の方法</h2>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>土地の評価（1利用区分につき）</th><th>加算料金（税込）</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>倍率地域の土地</th><td class="num">11,000円</td></tr>
+          <tr><th>路線価地域の土地</th><td class="num">55,000円</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>土地の評価の加算料金は、ライトプラン（220,000円〜・税込）、スタンダードプラン（385,000円〜・税込）のどちらでも同じです。基本料金やプランの条件は<a href="service-inheritance.html#plans">相続税申告のプラン・料金</a>をご覧ください。初回のご相談（約60分）は無料です。固定資産税の課税明細書をお持ちいただくと、どの土地にどんな確認が必要かを、その場でお伝えできます。</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="land-faq">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="Q&amp;A" data-reveal>
+        <span class="eyebrow">よくある質問</span>
+        <h2 class="section-title">土地・不動産の相続で、よくいただく質問</h2>
+      </div>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>固定資産税評価額と、相続税の評価額は違うのですか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>違います。路線価地域では路線価をもとに計算し、倍率地域では固定資産税評価額に国税庁が定めた倍率を掛けて計算します。そのうえで、土地の形や使われ方に応じた補正や、小規模宅地等の特例による減額を加えます。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>無料相談で、土地の評価額を出してもらえますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>その場で確認できる資料の範囲で、概算をお伝えします。ただし、補正が使えるかどうかは土地を実際に確かめないと分かりません。無料相談の段階の金額は、確認が進むと下がる可能性のある数字だとお考えください。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>測量をしていない古い土地です。登記簿の面積で評価してよいですか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>相続税では、実際の面積で評価するのが原則です。登記簿の面積と実際の面積が大きく違いそうな場合は、測量図や現地の状況から確認します。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>田んぼや畑を相続します。宅地と評価のしかたは違いますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>違います。農地は、純農地・中間農地・市街地周辺農地・市街地農地の4つに分けて評価します。郊外の田畑の多くは固定資産税評価額に倍率を掛けて評価しますが、市街地の農地は宅地に近い評価になります。農業を続ける場合には、農地等の相続税の納税猶予という制度もあります。</p>
+        </div></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ 関連コラム（columns.json の tags に land が付いた記事を自動表示） ============ -->
+  <section class="section section--alt" id="land-columns">
+    <div class="container container--narrow">
+      <aside class="related" aria-labelledby="land-columns-head" data-reveal>
+        <h2 class="related-head" id="land-columns-head">土地・不動産の相続に関するコラム</h2>
+        <ul class="related-list">
+          <!-- columns:related tag=land -->
+          <li>
+            <a href="column-shutokuhi.html">
+              <span class="related-meta"><time datetime="2026-12-07">2026.12.07</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">相続した土地を売るなら、3年10か月以内が有利です　〜税理士が『相続税の取得費加算の特例』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-touki.html">
+              <span class="related-meta"><time datetime="2026-11-09">2026.11.09</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">親の家の名義、そのままにしていませんか？　〜税理士が『相続登記の義務化』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-shokibo.html">
+              <span class="related-meta"><time datetime="2026-08-02">2026.08.02</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">親を自分の家に引き取って介護したら、実家の8割引きが使えませんでした　〜税理士が『小規模宅地等の特例と介護』を実例で解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-tochi.html">
+              <span class="related-meta"><time datetime="2026-07-31">2026.07.31</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">同じ土地なのに、評価額の見立てが10倍以上違いました　〜税理士が『土地の評価』と無料相談の使い方を実例で解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-kyoyu.html">
+              <span class="related-meta"><time datetime="2026-05-20">2026.05.20</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">共有取得による遺産分割の注意点を理解しよう　〜税理士が『共有取得』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <!-- /columns:related -->
+        </ul>
+      </aside>
+      <p class="article-back"><a href="service-inheritance.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 相続税申告・相続対策のページへ戻る</a></p>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-inner" data-reveal>
+      <h2>土地の相続は、初回無料相談から</h2>
+      <p>固定資産税の課税明細書をお持ちいただければ、どの土地にどんな確認が必要かをその場でお伝えします。<strong class="em-mark">初回のご相談（約60分）は無料</strong>です。</p>
+      <div class="cta-actions">
+        <a class="btn btn-accent btn-lg" href="contact.html"><i class="fa-solid fa-paper-plane"></i>初回無料相談はこちら</a>
+      </div>
+      <p class="cta-phone">お電話でのご相談はこちら<br><a href="tel:029-215-9400"><i class="fa-solid fa-phone"></i> 029-215-9400</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand-text"><span class="brand-name">日下部税理士事務所</span></span>
+      </a>
+      <p class="footer-desc">茨城県水戸市に根ざした、税理士による提案型の事務所です。</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">メニュー</h2>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">事務所紹介</a></li>
+        <li><a href="services.html">サービス・料金</a></li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">サービス</h2>
+      <ul>
+        <li><a href="service-tax.html">税務・会計顧問</a></li>
+        <li><a href="service-consulting.html">財務コンサルティング</a></li>
+        <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">事務所情報</h2>
+      <address class="footer-address">
+        〒311-4151<br>
+        茨城県水戸市姫子1丁目820-6<br>
+        ヴィラエスポワールⅠ 1F<br>
+        <a href="tel:029-215-9400">TEL：029-215-9400</a><br>
+        <span>FAX：029-215-9477</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <small>&copy; <span id="year">2026</span> 日下部税理士事務所</small>
+      <small>茨城県水戸市の税理士事務所</small>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "相続税申告（土地・不動産）",
+  "name": "土地・不動産の相続税評価",
+  "description": "自宅・農地・山林・雑種地・貸家の敷地など、土地・不動産を含む相続税申告。現地確認と役所調査のうえで補正と小規模宅地等の特例を検討。代表税理士が直接担当。",
+  "provider": {
+    "@type": "AccountingService",
+    "@id": "https://kskac.com/#office",
+    "name": "日下部税理士事務所",
+    "url": "https://kskac.com/"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "茨城県水戸市" },
+    { "@type": "City", "name": "茨城県ひたちなか市" },
+    { "@type": "City", "name": "茨城県那珂市" },
+    { "@type": "City", "name": "茨城県笠間市" },
+    { "@type": "City", "name": "茨城県小美玉市" },
+    { "@type": "City", "name": "茨城県常陸大宮市" },
+    { "@type": "City", "name": "茨城県茨城町" },
+    { "@type": "City", "name": "茨城県大洗町" },
+    { "@type": "City", "name": "茨城県城里町" },
+    { "@type": "State", "name": "茨城県" }
+  ],
+  "url": "https://kskac.com/inheritance-land.html",
+  "isRelatedTo": {
+    "@type": "Service",
+    "name": "相続税申告・相続対策",
+    "url": "https://kskac.com/service-inheritance.html"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceCurrency": "JPY",
+      "price": 11000,
+      "description": "倍率地域の土地の評価（1利用区分につき）11,000円（税込）・相続税申告の加算料金",
+      "url": "https://kskac.com/inheritance-land.html#fee"
+    },
+    {
+      "@type": "Offer",
+      "priceCurrency": "JPY",
+      "price": 55000,
+      "description": "路線価地域の土地の評価（1利用区分につき）55,000円（税込）・相続税申告の加算料金",
+      "url": "https://kskac.com/inheritance-land.html#fee"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://kskac.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "サービス・料金",
+      "item": "https://kskac.com/services.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "相続税申告・相続対策",
+      "item": "https://kskac.com/service-inheritance.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "土地・不動産の相続",
+      "item": "https://kskac.com/inheritance-land.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "固定資産税評価額と、相続税の評価額は違うのですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "違います。路線価地域では路線価をもとに計算し、倍率地域では固定資産税評価額に国税庁が定めた倍率を掛けて計算します。そのうえで、土地の形や使われ方に応じた補正や、小規模宅地等の特例による減額を加えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料相談で、土地の評価額を出してもらえますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "その場で確認できる資料の範囲で、概算をお伝えします。ただし、補正が使えるかどうかは土地を実際に確かめないと分かりません。無料相談の段階の金額は、確認が進むと下がる可能性のある数字だとお考えください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "測量をしていない古い土地です。登記簿の面積で評価してよいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "相続税では、実際の面積で評価するのが原則です。登記簿の面積と実際の面積が大きく違いそうな場合は、測量図や現地の状況から確認します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "田んぼや畑を相続します。宅地と評価のしかたは違いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "違います。農地は、純農地・中間農地・市街地周辺農地・市街地農地の4つに分けて評価します。郊外の田畑の多くは固定資産税評価額に倍率を掛けて評価しますが、市街地の農地は宅地に近い評価になります。農業を続ける場合には、農地等の相続税の納税猶予という制度もあります。"
+      }
+    }
+  ]
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
