@@ -2846,3 +2846,17 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 .spec-page .col-table td { text-align: left; }
 .spec-page .col-table td.num { text-align: right; }
 .spec-page .col-table tbody th { width: 36%; }
+
+/* 一次・二次相続の比較ツール（inheritance-niji.html） */
+.nc-summary { margin-top: 1.5rem; padding: 1rem 1.2rem; background: var(--color-primary-soft); border-left: 4px solid var(--color-primary); border-radius: var(--radius-sm); font-weight: 700; color: var(--color-ink); line-height: 1.8; }
+.nc-table th small { display: block; font-weight: 400; font-size: .78rem; color: var(--color-muted); }
+.nc-table tbody th { width: 22% !important; text-align: center !important; }
+.nc-table tr.is-best th, .nc-table tr.is-best td { background: #fff6d6; font-weight: 700; color: var(--color-ink); }
+.nc-sum { position: relative; }
+.nc-bar { display: flex; height: 6px; margin-top: .35rem; border-radius: 3px; overflow: hidden; background: var(--color-bg-alt); }
+.nc-bar i { display: block; height: 100%; }
+.nc-bar .b1, .nc-legend .b1 { background: var(--color-primary); }
+.nc-bar .b2, .nc-legend .b2 { background: #d08a3a; }
+.nc-legend { font-size: .82rem; color: var(--color-muted); margin-top: .6rem; }
+.nc-legend span { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; vertical-align: -1px; margin-right: .3rem; }
+.nc-legend .best { background: #fff6d6; border: 1px solid #e6cf7a; margin-left: .4rem; }
