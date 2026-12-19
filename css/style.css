@@ -2830,3 +2830,13 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 .ref-list { margin-top: .8rem; display: grid; gap: .45rem; font-size: .92rem; color: var(--color-body); }
 .ref-list li { position: relative; padding-left: 1.1rem; line-height: 1.7; }
 .ref-list li::before { content: ""; position: absolute; left: .2rem; top: .75em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--color-primary); }
+
+/* 相続ページ：財産の種類別の専門ページへの案内 */
+.topic-links { margin-top: 2.5rem; }
+.topic-links-head { font-size: 1.1rem; font-weight: 700; color: var(--color-ink); padding-left: .8rem; border-left: 4px solid var(--color-primary); }
+.topic-links ul { margin-top: 1rem; display: grid; gap: .8rem; }
+.topic-links a { position: relative; display: block; padding: 1.1rem 3rem 1.1rem 1.25rem; background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius-sm); color: var(--color-body); transition: border-color var(--transition), background var(--transition); }
+.topic-links a:hover { border-color: var(--color-primary); background: #fff; }
+.topic-links .tl-title { display: block; font-weight: 700; color: var(--color-primary); font-size: 1.02rem; }
+.topic-links .tl-desc { display: block; margin-top: .3rem; font-size: .88rem; line-height: 1.7; color: var(--color-muted); }
+.topic-links a > i { position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%); color: var(--color-primary); }
