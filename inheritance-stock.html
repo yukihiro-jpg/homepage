@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1b28">
+
+<!-- Google アナリティクス（GA4）※測定IDを変えるときは全HTMLを一括置換すること -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EYJYJXQECM"></script>
+<script>
+  /* 事務所内からのアクセスを集計に含めないための仕組み。
+     https://kskac.com/?noga=1 を一度開いた端末は、以後そのブラウザでは計測しない。
+     解除するときは https://kskac.com/?noga=0 を開く。 */
+  (function () {
+    try {
+      var q = window.location.search;
+      if (q.indexOf("noga=1") > -1) localStorage.setItem("kskac-noga", "1");
+      if (q.indexOf("noga=0") > -1) localStorage.removeItem("kskac-noga");
+      if (localStorage.getItem("kskac-noga") === "1") window["ga-disable-G-EYJYJXQECM"] = true;
+    } catch (e) {}
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-EYJYJXQECM");
+</script>
+<title>株式・投資信託・金融資産の相続税申告｜上場株式の評価額計算ツール｜日下部税理士事務所（茨城県水戸市）</title>
+<meta name="description" content="上場株式・投資信託・外国株式・非上場株式を含む相続税申告を、代表税理士が直接担当します。4つの価格で決まる上場株式の評価、特別口座や配当期待権の見落とし、名義口座の判断、料金まで。上場株式の相続税評価額を計算できるツールも掲載。茨城県水戸市・ひたちなか市など県央地域に対応。">
+<link rel="canonical" href="https://kskac.com/inheritance-stock.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="株式・投資信託・金融資産の相続税申告｜日下部税理士事務所">
+<meta property="og:description" content="上場株式は4つの価格のうち最も低いもので評価します。特別口座や配当期待権の見落とし、名義口座の判断まで、代表税理士が直接対応します。">
+<meta property="og:url" content="https://kskac.com/inheritance-stock.html">
+<meta property="og:site_name" content="日下部税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="日下部税理士事務所 ホームへ">
+      <span class="brand-text">
+        <span class="brand-name">日下部税理士事務所</span>
+        <span class="brand-sub">Kusakabe Tax &amp; Accounting</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <ul class="nav-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li class="has-dropdown">
+          <a href="about.html">事務所紹介 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="about.html#greeting">代表挨拶</a></li>
+            <li><a href="about.html#works">業務案内</a></li>
+            <li><a href="about.html#access">アクセスマップ</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="services.html" class="is-active" aria-current="page">サービス・料金 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="service-tax.html">税務・会計顧問</a></li>
+            <li><a href="service-consulting.html">財務コンサルティング</a></li>
+            <li><a href="service-inheritance.html" class="is-active" aria-current="page">相続税申告・相続対策</a></li>
+          </ul>
+        </li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">初回相談 無料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" data-en="STOCK">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="services.html">サービス・料金</a></li>
+          <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+          <li aria-current="page">株式・金融資産の相続</li>
+        </ol>
+      </nav>
+      <h1>株式・投資信託・金融資産の相続税申告</h1>
+    </div>
+  </section>
+
+  <!-- ページ内の目次（追従） -->
+  <nav class="page-toc" aria-label="ページ内の目次">
+    <div class="container page-toc-inner">
+      <span class="page-toc-label"><i class="fa-solid fa-list-ul" aria-hidden="true"></i> 目次</span>
+      <a href="#consult">ご相談内容</a>
+      <a href="#pitfalls">起きやすい問題</a>
+      <a href="#hyoka">評価の方法</a>
+      <a href="#calc">評価額の計算</a>
+      <a href="#model">モデルケース</a>
+      <a href="#support">当事務所の対応</a>
+      <a href="#fee">料金</a>
+      <a href="#stock-faq">よくある質問</a>
+    </div>
+  </nav>
+
+  <!-- ============ 導入 ============ -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="svc-intro" data-reveal>
+        <p><strong>「父の証券口座に、株式や投資信託が残っている」「どこの証券会社に口座があるのか分からない」</strong>——株式や投資信託は、相続税の計算で評価のしかたが細かく決められている財産です。亡くなった日の株価をそのまま使うとは限らず、配当や口座の名義など、預金にはない確認ごとがあります。</p>
+        <p>当事務所では、上場株式・投資信託・外国株式・公社債などの金融資産を含む相続税申告を、<strong>代表税理士 <a href="about.html#daihyo">日下部 幸広</a> が直接担当</strong>します。亡くなった方が経営していた会社の株式（非上場株式）の評価にも対応しています。</p>
+        <p>水戸市・ひたちなか市・那珂市・笠間市・小美玉市・常陸大宮市・茨城町・大洗町・城里町など県央地域の市町村を中心に、茨城県内であればできる限り対応いたします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ご相談内容 ============ -->
+  <section class="section section--alt" id="consult">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CONSULT" data-reveal>
+        <span class="eyebrow">ご相談内容</span>
+        <h2 class="section-title">こんなご相談に対応しています</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">証券会社の口座が複数あり、何をどこまで調べればよいか分からない</span></li>
+        <li><span class="ttl">投資信託・外国株式・ETF・上場REITなど、種類の違う金融商品が混ざっている</span></li>
+        <li><span class="ttl">配当金の通知は届くのに、どこで管理されている株式なのか分からない</span></li>
+        <li><span class="ttl">家族名義の証券口座や預金に、亡くなった親のお金が入っている</span></li>
+        <li><span class="ttl">亡くなった方が経営していた会社（同族会社）の株式がある</span></li>
+        <li><span class="ttl">相続した株式を売るか、そのまま持ち続けるか迷っている</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 起きやすい問題 ============ -->
+  <section class="section" id="pitfalls">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="PITFALLS" data-reveal>
+        <span class="eyebrow">注意点</span>
+        <h2 class="section-title">株式・金融資産の相続で起きやすい問題</h2>
+        <p class="section-lead">評価を高くしすぎる誤りと、財産を計上し忘れる誤りの、両方が起こります。</p>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>起きやすいこと</th><th>なぜ問題になるのか</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>亡くなった日の終値で、そのまま計上してしまう</th><td>上場株式は、4つの価格のうち最も低いものを使って評価できます。終値のままだと評価が高くなり、払わなくてよい相続税を払うことになりかねません</td></tr>
+          <tr><th>信託銀行の「特別口座」にある株式を見落とす</th><td>株券の電子化（平成21年）のときに証券会社へ移さなかった株式は、信託銀行などの特別口座で管理されています。証券会社の残高証明書には載りません</td></tr>
+          <tr><th>配当期待権・未収配当金を計上し忘れる</th><td>配当の基準日を過ぎてから亡くなった場合、まだ受け取っていない配当も相続財産になります</td></tr>
+          <tr><th>家族名義の口座を、対象外だと思い込む</th><td>名義が家族でも、実際には亡くなった方のお金で買い、亡くなった方が管理していたものは相続財産になります（いわゆる名義株・名義預金）。税務調査で確認されやすい点です</td></tr>
+          <tr><th>投資信託を基準価額だけで評価する</th><td>解約したときに差し引かれる源泉徴収税額や信託財産留保額・解約手数料を、評価額から控除できます</td></tr>
+          <tr><th>非上場株式の評価方法を取り違える</th><td>同族会社の株式は、相続する人の立場と会社の規模によって評価方法が変わり、評価額が何倍も違うことがあります</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>このうち特別口座と名義口座は、ご家族だけでは気づきにくいところです。配当金の通知書や株主総会の招集通知が届いている会社があれば、その書類に株式を管理している信託銀行（株主名簿管理人）が書かれています。お手元の書類は、捨てずにとっておいてください。</p>
+    </div>
+  </section>
+
+  <!-- ============ 評価の方法 ============ -->
+  <section class="section section--alt" id="hyoka">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="VALUATION" data-reveal>
+        <span class="eyebrow">評価の方法</span>
+        <h2 class="section-title">財産の種類ごとの評価方法</h2>
+        <p class="section-lead">相続税の計算では、財産評価基本通達という国税庁の定めに従って評価します。</p>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>財産</th><th>評価の方法</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>上場株式</th><td>次の4つのうち、最も低い価額<br>①亡くなった日の終値　②亡くなった月の終値の月平均　③その前月の月平均　④その前々月の月平均</td></tr>
+          <tr><th>ETF・上場REIT</th><td>上場株式と同じく、4つの価格のうち最も低い価額</td></tr>
+          <tr><th>投資信託（上場していないもの）</th><td>亡くなった日の基準価額 × 口数から、解約したときに差し引かれる源泉徴収税額・信託財産留保額・解約手数料を控除した金額</td></tr>
+          <tr><th>外国の上場株式</th><td>国内の上場株式に準じて評価し、原則として取引先の金融機関が公表する対顧客直物電信買相場（TTB）で円に換算</td></tr>
+          <tr><th>個人向け国債</th><td>亡くなった日に中途換金したとすれば受け取れる金額</td></tr>
+          <tr><th>配当期待権</th><td>受け取る見込みの配当金から、源泉徴収される所得税等を差し引いた金額</td></tr>
+          <tr class="is-total"><th>非上場株式（同族会社の株式）</th><td>経営に関わる株主（同族株主等）は、会社の規模に応じて類似業種比準価額と純資産価額を組み合わせて評価。それ以外の株主は配当還元方式で評価</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>上場株式の4つの価格を比べられるのは、相続税の評価ならではの扱いです。株価が下がっている途中で亡くなった場合は亡くなった日の終値が、上がっている途中で亡くなった場合は前々月の月平均が、最も低くなることが多くあります。なお、配当落ちや株式分割の前後に亡くなった場合は、価格の調整が必要になることがあります。</p>
+    </div>
+  </section>
+
+  <!-- ============ 計算ツール ============ -->
+  <section class="section" id="calc">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CALCULATOR" data-reveal>
+        <span class="eyebrow">計算ツール</span>
+        <h2 class="section-title">上場株式の相続税評価額を計算する</h2>
+        <p class="section-lead">4つの価格と株数を入れると、評価に使う価額と評価額を計算します。</p>
+      </div>
+
+      <div class="calc stock-calc" data-reveal>
+        <form id="stock-calc-form" novalidate>
+          <div class="calc-grid">
+            <div class="calc-field full">
+              <label for="sc-shares">株数</label>
+              <div class="calc-input"><input type="number" id="sc-shares" min="0" step="1" inputmode="numeric" value="1000"><span class="unit">株</span></div>
+            </div>
+            <div class="calc-field">
+              <label for="sc-p1">① 亡くなった日の終値</label>
+              <div class="calc-input"><input type="number" id="sc-p1" min="0" step="0.1" inputmode="decimal" value="2500"><span class="unit">円</span></div>
+            </div>
+            <div class="calc-field">
+              <label for="sc-p2">② 亡くなった月の月平均</label>
+              <div class="calc-input"><input type="number" id="sc-p2" min="0" step="0.1" inputmode="decimal" value="2420"><span class="unit">円</span></div>
+            </div>
+            <div class="calc-field">
+              <label for="sc-p3">③ 前月の月平均</label>
+              <div class="calc-input"><input type="number" id="sc-p3" min="0" step="0.1" inputmode="decimal" value="2380"><span class="unit">円</span></div>
+            </div>
+            <div class="calc-field">
+              <label for="sc-p4">④ 前々月の月平均</label>
+              <div class="calc-input"><input type="number" id="sc-p4" min="0" step="0.1" inputmode="decimal" value="2300"><span class="unit">円</span></div>
+            </div>
+          </div>
+          <div class="calc-actions">
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fa-solid fa-calculator"></i> 評価額を計算する</button>
+          </div>
+        </form>
+        <!-- 計算結果：JavaScriptが動かない環境でも、初期値での計算例が読めるように最初から書いておく -->
+        <div class="calc-result" id="stock-calc-result" aria-live="polite">
+          <div class="calc-row"><span class="clabel">評価に使う価額</span><span class="cval" id="sc-out-price">2,300円（④ 前々月の月平均）</span></div>
+          <div class="calc-row"><span class="clabel">相続税評価額</span><span class="cval" id="sc-out-value">2,300,000円</span></div>
+          <div class="calc-row"><span class="clabel">亡くなった日の終値で計算した場合との差</span><span class="cval" id="sc-out-diff">−200,000円</span></div>
+        </div>
+      </div>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">計算方法</h3>
+        <p class="svc-text">①〜④の4つの価格のうち、最も低いものを「評価に使う価額」とし、株数を掛けて相続税評価額を求めます（財産評価基本通達169）。銘柄ごとに計算しますので、複数の銘柄がある場合は1銘柄ずつ入力してください。</p>
+        <h3 class="sub-head">計算例</h3>
+        <p class="svc-text">1,000株を持っていた銘柄で、①亡くなった日の終値が2,500円、②その月の月平均が2,420円、③前月の月平均が2,380円、④前々月の月平均が2,300円だったとします。最も低いのは④の2,300円なので、評価額は2,300円 × 1,000株 ＝ <strong>230万円</strong>です。亡くなった日の終値で計算した250万円より、20万円低くなります。（上の計算ツールの初期値は、この例の数字です。）</p>
+        <h3 class="sub-head">4つの価格の調べ方</h3>
+        <p class="svc-text">証券会社に依頼すると、残高証明書とあわせて、相続税の評価に使う価格を記載した書類を発行してもらえることがあります。ご自身で調べる場合は、各月の毎日の終値を平均して月平均を求めます。</p>
+        <h3 class="sub-head">前提条件と注意事項</h3>
+        <ul class="check-list">
+          <li><span class="ttl">亡くなった日に取引がなかった場合</span><span class="desc">亡くなった日に最も近い日の終値を使うなど、別の扱いになります。</span></li>
+          <li><span class="ttl">配当落ち・権利落ち・株式分割の前後</span><span class="desc">価格の調整が必要になることがあり、このツールでは計算していません。</span></li>
+          <li><span class="ttl">複数の証券取引所に上場している銘柄</span><span class="desc">どの取引所の価格を使うかを選べます。</span></li>
+          <li><span class="ttl">配当期待権・未収配当金</span><span class="desc">株式の評価額とは別に計上します。このツールの結果には含まれていません。</span></li>
+        </ul>
+        <p class="cf-note">※このツールは一般的な計算方法による概算です。実際の申告では、個別の事情によって評価が異なる場合があります。入力した内容は送信・保存されません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ モデルケース ============ -->
+  <section class="section section--alt" id="model">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="MODEL CASE" data-reveal>
+        <span class="eyebrow">モデルケース</span>
+        <h2 class="section-title">証券口座の確認で、評価額はこう変わります</h2>
+        <p class="section-lead">仮の数字によるモデルケースです。実際のお客様の事例ではありません。</p>
+      </div>
+      <p class="svc-text" data-reveal>お父さまが亡くなり、証券口座に上場株式が3銘柄ありました。証券会社の残高証明書の金額（亡くなった日の終値で計算したもの）は1,500万円です。ここから確認を進めると、次のようになりました。</p>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>確認したこと</th><th>評価額への影響</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>残高証明書の金額（亡くなった日の終値）</th><td class="num">1,500万円</td></tr>
+          <tr><th>3銘柄それぞれ、4つの価格のうち最も低いものを採用</th><td class="num">−90万円</td></tr>
+          <tr><th>配当金の通知書から、信託銀行の特別口座にある株式が見つかった</th><td class="num">＋60万円</td></tr>
+          <tr><th>配当の基準日後に亡くなっていたため、配当期待権を計上</th><td class="num">＋8万円</td></tr>
+          <tr class="is-total"><th>申告する評価額</th><td class="num">1,478万円</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>評価額は、下げられるところは下げ、計上が漏れているものは拾います。結果として、このモデルケースでは残高証明書の金額とほとんど変わりません。それでも、<strong>特別口座の株式や配当期待権を申告しないままにすると、後から税務調査で指摘され、過少申告加算税や延滞税がかかることがあります。</strong>正しく評価することが、結局はいちばん負担の少ない申告になります。</p>
+    </div>
+  </section>
+
+  <!-- ============ 当事務所の対応 ============ -->
+  <section class="section" id="support">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="SUPPORT" data-reveal>
+        <span class="eyebrow">当事務所の対応</span>
+        <h2 class="section-title">当事務所の対応内容と特徴</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">代表税理士が、ご相談から申告まで直接担当します</span><span class="desc">財産の評価も、ご家族へのご説明も、同じ税理士が行います。</span></li>
+        <li><span class="ttl">口座の漏れがないかを確認します</span><span class="desc">通帳の入出金、配当金の通知書、証券会社や信託銀行からの郵便物などを手がかりに確認します。口座のある証券会社が分からない場合は、証券保管振替機構（ほふり）への開示請求という方法もあります。</span></li>
+        <li><span class="ttl">銘柄ごとに4つの価格を確認して評価します</span><span class="desc">投資信託の控除額、外国株式の為替換算、配当期待権もあわせて確認します。</span></li>
+        <li><span class="ttl">家族名義の口座が相続財産にあたるかを検討します</span><span class="desc">誰のお金で買い、誰が管理していたかを、資料とお話の両方から確認します。</span></li>
+        <li><span class="ttl">非上場株式（同族会社の株式）を評価します</span><span class="desc">決算書・法人税申告書をもとに、会社の規模の判定から評価方式の選択まで行います。</span></li>
+      </ul>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">税理士が判断するポイント</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>場面</th><th>判断のポイント</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>家族名義の口座</th><td>口座を開いた経緯、お金の出どころ、取引の指示や管理をしていた人、配当の受け取り先などから、実質的に誰の財産かを判断します</td></tr>
+            <tr><th>遺産の分け方</th><td>株式は分けやすい一方で、値動きがあります。評価額と、分けた後の時価は違うため、評価額だけで公平さを測らないようにします</td></tr>
+            <tr><th>二次相続</th><td>配偶者が多くの株式を相続すると、次の相続（二次相続）で配偶者の財産として再び相続税の対象になります。一次相続と二次相続の合計で考えます</td></tr>
+            <tr><th>相続後の売却</th><td>相続税の申告期限から3年以内に売れば、払った相続税の一部を取得費に加算できます。売る予定がある場合は、時期も含めて検討します</td></tr>
+            <tr class="is-total"><th>非上場株式</th><td>誰が相続するか（相続後の議決権の割合）によって評価方式が変わり、評価額が大きく違うことがあります。分け方と評価をあわせて検討します</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 料金 ============ -->
+  <section class="section section--alt" id="fee">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="FEE" data-reveal>
+        <span class="eyebrow">料金</span>
+        <h2 class="section-title">料金とご相談の方法</h2>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>財産の内容</th><th>ご利用いただけるプラン</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>上場株式・投資信託などの金融資産</th><td>ライトプラン（220,000円〜・税込）またはスタンダードプラン（385,000円〜・税込）。上場株式・投資信託の評価に加算料金はかかりません</td></tr>
+          <tr><th>非上場株式（同族会社の株式）がある</th><td>スタンダードプラン（385,000円〜・税込）＋非上場株式の評価 110,000円〜（税込）</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>ライトプランには、遺産総額6,000万円未満などの条件があります。料金の詳細は<a href="service-inheritance.html#plans">相続税申告のプラン・料金</a>をご覧ください。初回のご相談（約60分）は無料です。証券会社の残高証明書や配当金の通知書など、お手元にある書類をお持ちいただくと、何を確認すべきかをその場でお伝えできます。</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="stock-faq">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="Q&amp;A" data-reveal>
+        <span class="eyebrow">よくある質問</span>
+        <h2 class="section-title">株式・金融資産の相続で、よくいただく質問</h2>
+      </div>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>亡くなった親が、どこの証券会社に口座を持っていたか分かりません。</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>通帳の入出金の記録、配当金の通知書、証券会社や信託銀行から届く郵便物が手がかりになります。それでも分からない場合は、相続人から証券保管振替機構（ほふり）に開示請求をすると、口座のある証券会社や信託銀行を調べることができます。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>相続した株式は、すぐに売ったほうがよいですか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>相続税の評価額は売るかどうかに関係なく決まりますので、相続税のために急いで売る必要はありません。売った場合は、亡くなった方が買ったときの値段をもとに利益を計算し、所得税と住民税がかかります。相続税の申告期限から3年以内に売れば、払った相続税の一部を取得費に加算できる特例があります。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>NISA口座の株式や投資信託はどうなりますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>相続税の評価は、NISA口座以外のものと同じ方法で行います。NISAの非課税の扱いは相続人に引き継がれないため、相続人の課税口座（特定口座や一般口座）に移すことになります。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>財産のほとんどが株式と預金です。それでも依頼できますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>はい、もちろんです。不動産がない場合でも、相続税の申告が必要であれば通常どおりお受けします。金融資産は評価の根拠となる資料が多くなりますので、早めにご相談いただくと手続きがスムーズです。</p>
+        </div></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ 関連コラム（columns.json の tags に stock が付いた記事を自動表示） ============ -->
+  <section class="section section--alt" id="stock-columns">
+    <div class="container container--narrow">
+      <aside class="related" aria-labelledby="stock-columns-head" data-reveal>
+        <h2 class="related-head" id="stock-columns-head">株式・金融資産の相続に関するコラム</h2>
+        <ul class="related-list">
+          <!-- columns:related tag=stock -->
+          <li>
+            <a href="column-shutokuhi.html">
+              <span class="related-meta"><time datetime="2026-12-07">2026.12.07</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">相続した土地を売るなら、3年10か月以内が有利です　〜税理士が『相続税の取得費加算の特例』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <!-- /columns:related -->
+        </ul>
+      </aside>
+      <p class="article-back"><a href="service-inheritance.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 相続税申告・相続対策のページへ戻る</a></p>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-inner" data-reveal>
+      <h2>株式・金融資産の相続は、初回無料相談から</h2>
+      <p>証券会社の残高証明書や配当金の通知書など、お手元の書類をお持ちいただければ、何を確認すべきかをその場でお伝えします。<strong class="em-mark">初回のご相談（約60分）は無料</strong>です。</p>
+      <div class="cta-actions">
+        <a class="btn btn-accent btn-lg" href="contact.html"><i class="fa-solid fa-paper-plane"></i>初回無料相談はこちら</a>
+      </div>
+      <p class="cta-phone">お電話でのご相談はこちら<br><a href="tel:029-215-9400"><i class="fa-solid fa-phone"></i> 029-215-9400</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand-text"><span class="brand-name">日下部税理士事務所</span></span>
+      </a>
+      <p class="footer-desc">茨城県水戸市に根ざした、税理士による提案型の事務所です。</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">メニュー</h2>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">事務所紹介</a></li>
+        <li><a href="services.html">サービス・料金</a></li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">サービス</h2>
+      <ul>
+        <li><a href="service-tax.html">税務・会計顧問</a></li>
+        <li><a href="service-consulting.html">財務コンサルティング</a></li>
+        <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">事務所情報</h2>
+      <address class="footer-address">
+        〒311-4151<br>
+        茨城県水戸市姫子1丁目820-6<br>
+        ヴィラエスポワールⅠ 1F<br>
+        <a href="tel:029-215-9400">TEL：029-215-9400</a><br>
+        <span>FAX：029-215-9477</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <small>&copy; <span id="year">2026</span> 日下部税理士事務所</small>
+      <small>茨城県水戸市の税理士事務所</small>
+    </div>
+  </div>
+</footer>
+
+<script src="js/stock-calc.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "相続税申告（株式・投資信託・金融資産）",
+  "name": "株式・投資信託・金融資産の相続税申告",
+  "description": "上場株式・投資信託・外国株式・公社債などの金融資産、および非上場株式（同族会社の株式）を含む相続税申告。代表税理士が直接担当。",
+  "provider": {
+    "@type": "AccountingService",
+    "@id": "https://kskac.com/#office",
+    "name": "日下部税理士事務所",
+    "url": "https://kskac.com/"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "茨城県水戸市" },
+    { "@type": "City", "name": "茨城県ひたちなか市" },
+    { "@type": "City", "name": "茨城県那珂市" },
+    { "@type": "City", "name": "茨城県笠間市" },
+    { "@type": "City", "name": "茨城県小美玉市" },
+    { "@type": "City", "name": "茨城県常陸大宮市" },
+    { "@type": "City", "name": "茨城県茨城町" },
+    { "@type": "City", "name": "茨城県大洗町" },
+    { "@type": "City", "name": "茨城県城里町" },
+    { "@type": "State", "name": "茨城県" }
+  ],
+  "url": "https://kskac.com/inheritance-stock.html",
+  "isRelatedTo": { "@type": "Service", "name": "相続税申告・相続対策", "url": "https://kskac.com/service-inheritance.html" },
+  "offers": [
+    { "@type": "Offer", "priceCurrency": "JPY", "price": 220000, "description": "相続税ライトプラン 220,000円〜（税込）", "url": "https://kskac.com/service-inheritance.html#plan-light" },
+    { "@type": "Offer", "priceCurrency": "JPY", "price": 385000, "description": "相続税スタンダードプラン 385,000円〜（税込）", "url": "https://kskac.com/service-inheritance.html#plan-standard" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kskac.com/" },
+    { "@type": "ListItem", "position": 2, "name": "サービス・料金", "item": "https://kskac.com/services.html" },
+    { "@type": "ListItem", "position": 3, "name": "相続税申告・相続対策", "item": "https://kskac.com/service-inheritance.html" },
+    { "@type": "ListItem", "position": 4, "name": "株式・金融資産の相続", "item": "https://kskac.com/inheritance-stock.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "亡くなった親が、どこの証券会社に口座を持っていたか分かりません。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通帳の入出金の記録、配当金の通知書、証券会社や信託銀行から届く郵便物が手がかりになります。それでも分からない場合は、相続人から証券保管振替機構（ほふり）に開示請求をすると、口座のある証券会社や信託銀行を調べることができます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "相続した株式は、すぐに売ったほうがよいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "相続税の評価額は売るかどうかに関係なく決まりますので、相続税のために急いで売る必要はありません。売った場合は、亡くなった方が買ったときの値段をもとに利益を計算し、所得税と住民税がかかります。相続税の申告期限から3年以内に売れば、払った相続税の一部を取得費に加算できる特例があります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NISA口座の株式や投資信託はどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "相続税の評価は、NISA口座以外のものと同じ方法で行います。NISAの非課税の扱いは相続人に引き継がれないため、相続人の課税口座（特定口座や一般口座）に移すことになります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "財産のほとんどが株式と預金です。それでも依頼できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい、もちろんです。不動産がない場合でも、相続税の申告が必要であれば通常どおりお受けします。金融資産は評価の根拠となる資料が多くなりますので、早めにご相談いただくと手続きがスムーズです。"
+      }
+    }
+  ]
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

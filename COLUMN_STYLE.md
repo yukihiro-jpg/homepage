@@ -129,21 +129,41 @@ python3 tools/build-fonts.py
 | `◉` (U+25C9) | `◎` (U+25CE) |
 | `✕` (U+2715) | `×` (U+00D7) |
 
-## 公開時に一緒に更新するファイル
+## 公開時に一緒に更新するファイル（columns.json に1件足してスクリプトを実行）
 
-- `column.html` … 一覧の先頭に `.news-item` を追加（`data-cat` にカテゴリ名）
-- `index.html` … トップの新着一覧の先頭にも追加（一覧は5件に保ち、いちばん古いものを外す）
-- `sitemap.xml` … 新記事のURLを追加
+一覧・トップの新着・サイトマップ・分野別の関連コラムは、手で書き換えない。
+`columns.json` の `columns` の先頭に1件追加し、次を実行する。
+
+```
+python3 tools/build-columns.py
+```
+
+```json
+{
+  "file": "column-〇〇.html",
+  "date": "2026-12-21",
+  "cat": "相続・相続対策",
+  "title": "一覧に出すタイトル（h1と同じ。〜の前は全角スペース）",
+  "tags": ["land"]
+}
+```
+
+- `tags`（分野タグ）は**必ず1つ以上**付ける。使えるのは `columns.json` の `tag_names` のキー
+  （land 土地・不動産／stock 株式・金融資産／niji 一次・二次相続／jishakabu 非上場株式・事業承継／
+  seizen 生前対策／kihon 相続の基本・手続き／tax 税務・会計）
+- タグを付けると、その分野の専門サービスページ（例：`inheritance-stock.html`）の
+  「関連コラム」欄に自動で載る
+- 記事を書き直したときは `"updated": "YYYY-MM-DD"` を足す（サイトマップの更新日になる）
+- トップの新着は自動で新しい順に5件になる
 
 ## 公開日を先に延ばす場合（予約投稿）
 
-このサイトに予約投稿の機能はないため、次の4か所で「隠す／出す」を切り替える。
+このサイトに予約投稿の機能はないため、次の2か所で「隠す／出す」を切り替える。
 
 隠すとき（記事ファイルは残したまま）：
 
 1. `column-〇〇.html` の `<head>` に `<meta name="robots" content="noindex, nofollow">` を入れる
-2. `column.html` の該当 `.news-item` を HTMLコメント `<!-- -->` で囲む
-3. `index.html` の該当 `.news-item` を HTMLコメントで囲む（一覧が5件になるよう調整）
-4. `sitemap.xml` の該当 `<url>` をHTMLコメントで囲む
+2. `columns.json` の該当記事に `"hidden": true` を付けて `python3 tools/build-columns.py` を実行する
+   （一覧・トップ・サイトマップ・関連コラムのすべてから外れる）
 
-公開日に出すとき：上の4か所のコメント記号と `robots` の行を外して push するだけ。
+公開日に出すとき：`robots` の行と `"hidden": true` を外し、スクリプトを実行して push するだけ。

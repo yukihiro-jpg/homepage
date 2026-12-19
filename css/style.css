@@ -2816,3 +2816,12 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 .article-author { margin-top: .9rem; font-size: .85rem; color: rgba(255,255,255,.72); }
 .article-author a { color: #fff; text-decoration: underline; text-underline-offset: .2em; text-decoration-color: rgba(255,255,255,.4); }
 .article-author a:hover { text-decoration-color: #fff; }
+
+/* 専門サービスページ（inheritance-*.html）の小見出し：block-head より軽い見た目 */
+.sub-head { margin-top: 2rem; padding-left: .8rem; border-left: 4px solid var(--color-primary); font-size: 1.1rem; font-weight: 700; color: var(--color-ink); line-height: 1.5; }
+.svc-block > .sub-head:first-child { margin-top: 0; }
+.sub-head + .svc-text { margin-top: .6rem; }
+.sub-head + .check-list, .sub-head + .col-table-wrap { margin-top: 1rem; }
+/* 上場株式の計算ツール：結果の文言が長いので折り返す */
+.stock-calc .calc-row .clabel { flex: 1 1 auto; min-width: 6em; }
+.stock-calc #sc-out-price { white-space: normal; text-align: right; }
