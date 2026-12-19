@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1b28">
+
+<!-- Google アナリティクス（GA4）※測定IDを変えるときは全HTMLを一括置換すること -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EYJYJXQECM"></script>
+<script>
+  /* 事務所内からのアクセスを集計に含めないための仕組み。
+     https://kskac.com/?noga=1 を一度開いた端末は、以後そのブラウザでは計測しない。
+     解除するときは https://kskac.com/?noga=0 を開く。 */
+  (function () {
+    try {
+      var q = window.location.search;
+      if (q.indexOf("noga=1") > -1) localStorage.setItem("kskac-noga", "1");
+      if (q.indexOf("noga=0") > -1) localStorage.removeItem("kskac-noga");
+      if (localStorage.getItem("kskac-noga") === "1") window["ga-disable-G-EYJYJXQECM"] = true;
+    } catch (e) {}
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-EYJYJXQECM");
+</script>
+<title>非上場株式（自社株）の評価・事業承継｜会社規模の判定ツール｜日下部税理士事務所（茨城県水戸市）</title>
+<meta name="description" content="非上場株式（自社株）の相続税・贈与税の評価方法、類似業種比準方式と純資産価額方式、会社の規模の判定ツール、事業承継税制（納税猶予）の特例措置と一般措置、料金まで。代表税理士が直接対応。茨城県水戸市・ひたちなか市など県央地域に対応。">
+<link rel="canonical" href="https://kskac.com/inheritance-jishakabu.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="非上場株式（自社株）の評価・事業承継｜日下部税理士事務所">
+<meta property="og:description" content="自社株の評価方法と会社の規模の判定ツール、事業承継税制（納税猶予）の期限と注意点をまとめました。">
+<meta property="og:url" content="https://kskac.com/inheritance-jishakabu.html">
+<meta property="og:site_name" content="日下部税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="日下部税理士事務所 ホームへ">
+      <span class="brand-text">
+        <span class="brand-name">日下部税理士事務所</span>
+        <span class="brand-sub">Kusakabe Tax &amp; Accounting</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <ul class="nav-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li class="has-dropdown">
+          <a href="about.html">事務所紹介 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="about.html#greeting">代表挨拶</a></li>
+            <li><a href="about.html#works">業務案内</a></li>
+            <li><a href="about.html#access">アクセスマップ</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="services.html" class="is-active" aria-current="page">サービス・料金 <i class="fa-solid fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+          <ul class="dropdown">
+            <li><a href="service-tax.html">税務・会計顧問</a></li>
+            <li><a href="service-consulting.html">財務コンサルティング</a></li>
+            <li><a href="service-inheritance.html" class="is-active" aria-current="page">相続税申告・相続対策</a></li>
+          </ul>
+        </li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">初回相談 無料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="spec-page">
+  <section class="page-hero" data-en="SHARES">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="services.html">サービス・料金</a></li>
+          <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+          <li aria-current="page">非上場株式の評価・事業承継</li>
+        </ol>
+      </nav>
+      <h1>非上場株式（自社株）の評価・事業承継</h1>
+    </div>
+  </section>
+
+  <!-- ページ内の目次（追従） -->
+  <nav class="page-toc" aria-label="ページ内の目次">
+    <div class="container page-toc-inner">
+      <span class="page-toc-label"><i class="fa-solid fa-list-ul" aria-hidden="true"></i> 目次</span>
+      <a href="#consult">ご相談内容</a>
+      <a href="#pitfalls">起きやすい問題</a>
+      <a href="#shikumi">評価の仕組み</a>
+      <a href="#calc">会社規模の判定</a>
+      <a href="#zeisei">事業承継税制</a>
+      <a href="#support">当事務所の対応</a>
+      <a href="#fee">料金</a>
+      <a href="#kabu-faq">よくある質問</a>
+    </div>
+  </nav>
+
+  <!-- ============ 導入 ============ -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="svc-intro" data-reveal>
+        <p><strong>「会社の株は、出資した金額くらいの価値だと思っていた」「後継者に株を渡したいが、いくらになるのか見当がつかない」</strong>——上場していない会社の株（非上場株式・自社株）は、市場の値段がないため、相続税や贈与税では決められた方法で評価します。業績のよい会社や、長年の利益が積み上がった会社では、株価が出資金額の何倍にもなることがあります。</p>
+        <p>当事務所では、相続税申告・贈与税申告のための株価の評価に加え、生前の株価の試算、後継者への株の移し方、事業承継税制（納税猶予）の手続きまで、代表税理士 <a href="about.html#daihyo">日下部 幸広</a> が直接ご相談をお受けします。</p>
+        <p>水戸市・ひたちなか市・那珂市・笠間市・小美玉市・常陸大宮市・茨城町・大洗町・城里町など県央地域の市町村を中心に、茨城県内であればできる限り対応いたします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ご相談内容 ============ -->
+  <section class="section section--alt" id="consult">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CONSULT" data-reveal>
+        <span class="eyebrow">ご相談内容</span>
+        <h2 class="section-title">こんなご相談に対応しています</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">会社を経営していた親が亡くなり、会社の株を相続することになった</span></li>
+        <li><span class="ttl">後継者に株を贈与したいが、株価がいくらになるかわからない</span></li>
+        <li><span class="ttl">業績が好調で、将来の相続税がどのくらいになるか心配</span></li>
+        <li><span class="ttl">事業承継税制（納税猶予）を使えるか、使うべきか知りたい</span></li>
+        <li><span class="ttl">後継者とほかの子どもとの公平をどう保つか悩んでいる</span></li>
+        <li><span class="ttl">親族や元役員など、社長以外が持っている株を整理したい</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 起きやすい問題 ============ -->
+  <section class="section" id="pitfalls">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="PITFALLS" data-reveal>
+        <span class="eyebrow">注意点</span>
+        <h2 class="section-title">自社株の相続・承継で起きやすい問題</h2>
+        <p class="section-lead">株価を知らないまま相続を迎えると、納税や会社の経営に影響が出ることがあります。</p>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>起きやすいこと</th><th>なぜ問題になるのか</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>株の価値を出資金額のままだと思い込む</th><td>利益が積み上がった会社や、土地を持つ会社では、株価が出資金額の何倍にもなることがあります</td></tr>
+          <tr><th>株価を知らないまま相続を迎える</th><td>株はすぐに現金にできないため、相続税の納税資金が足りなくなることがあります</td></tr>
+          <tr><th>後継者に株を集めて、ほかの相続人への配慮が足りない</th><td>ほかの相続人から遺留分を請求されると、金銭で支払う必要が出たり、株が分散したりすることがあります</td></tr>
+          <tr><th>名義だけの株や、分散した株を放置する</th><td>株主がはっきりしないと、後継者が会社の重要な決定をしにくくなります。相続が重なるほど整理が難しくなります</td></tr>
+          <tr class="is-total"><th>事業承継税制の期限を見落とす</th><td>特例措置は、特例承継計画の提出が令和9年9月30日まで、贈与・相続が令和9年12月31日までです</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 評価の仕組み ============ -->
+  <section class="section section--alt" id="shikumi">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="VALUATION" data-reveal>
+        <span class="eyebrow">評価の仕組み</span>
+        <h2 class="section-title">非上場株式の評価方法</h2>
+      </div>
+      <p class="svc-text" data-reveal>非上場株式は、株を取得する人が、会社の経営を支配する同族株主等か、それ以外の株主かによって評価方法が変わります。</p>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>株を取得する人</th><th>評価方法</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>同族株主等（社長のご家族など）</th><td>原則的評価方式。会社の規模に応じて、類似業種比準方式・純資産価額方式、またはその併用で評価します</td></tr>
+          <tr class="is-total"><th>同族株主以外の株主（従業員・取引先など）</th><td>配当還元方式。1年間の配当金額を10%で割り戻して評価します。原則的評価方式より低くなることが多い方法です</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">原則的評価方式の2つの計算方法</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>計算方法</th><th>内容</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>類似業種比準方式</th><td>同じ業種の上場会社の株価をもとに、1株あたりの「配当金額」「利益金額」「純資産価額（帳簿価額）」の3つを比べて計算します。利益が多い年ほど高くなります</td></tr>
+            <tr class="is-total"><th>純資産価額方式</th><td>会社の資産と負債を相続税評価額に置き換えて、その差額から、含み益にかかる法人税等に相当する額を差し引いて計算します。土地などの含み益や、過去の利益の積み上がりが反映されます</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <h3 class="sub-head">会社の規模による使い分け</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>会社の規模</th><th>評価方法</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>大会社</th><td>類似業種比準価額（純資産価額のほうが低ければ、純資産価額を選べます）</td></tr>
+            <tr><th>中会社</th><td>類似業種比準価額と純資産価額の併用。類似業種比準価額の割合（L）は、規模に応じて0.90・0.75・0.60のいずれかです</td></tr>
+            <tr class="is-total"><th>小会社</th><td>純資産価額（類似業種比準価額×0.50＋純資産価額×0.50 も選べます）</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="svc-text">このほか、資産のうち株式や土地の割合が高い会社、開業から3年未満の会社などは「特定の評価会社」として、原則として純資産価額で評価します。</p>
+        <h3 class="sub-head">参考資料（国税庁）</h3>
+        <ul class="ref-list">
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4638.htm" target="_blank" rel="noopener">タックスアンサー No.4638 取引相場のない株式の評価</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/08/02.htm#a-178" target="_blank" rel="noopener">財産評価基本通達178・179（会社の規模の区分と評価の原則）</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/08/04.htm#a-188" target="_blank" rel="noopener">財産評価基本通達188（同族株主以外の株主等が取得した株式）</a></li>
+          <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/08/05.htm#a-189" target="_blank" rel="noopener">財産評価基本通達189（特定の評価会社の株式）</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 会社規模の判定ツール ============ -->
+  <section class="section" id="calc">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="CHECK" data-reveal>
+        <span class="eyebrow">判定ツール</span>
+        <h2 class="section-title">会社の規模と評価方法を判定する</h2>
+        <p class="section-lead">直前の決算の数字を入れると、大会社・中会社・小会社のどれにあたるかと、原則的な評価方法がわかります。</p>
+      </div>
+
+      <div class="calc kabu-size" data-reveal>
+        <form id="kabu-size-form" novalidate>
+          <div class="calc-grid">
+            <div class="calc-field full">
+              <span class="calc-label" id="ks-ind-label">業種（売上が最も多い業種）</span>
+              <div class="seg" role="radiogroup" aria-labelledby="ks-ind-label">
+                <label><input type="radio" name="ks-ind" value="oroshi"><span>卸売業</span></label>
+                <label><input type="radio" name="ks-ind" value="kouri"><span>小売・サービス業</span></label>
+                <label><input type="radio" name="ks-ind" value="other" checked><span>それ以外</span></label>
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="ks-emp">従業員数（役員を除く）</label>
+              <div class="calc-input"><input type="number" id="ks-emp" min="0" step="1" inputmode="decimal" value="12"><span class="unit">人</span></div>
+            </div>
+            <div class="calc-field">
+              <label for="ks-asset">総資産（帳簿価額）</label>
+              <div class="calc-input"><input type="number" id="ks-asset" min="0" step="100" inputmode="numeric" value="30000"><span class="unit">万円</span></div>
+            </div>
+            <div class="calc-field full">
+              <label for="ks-sales">直前期1年間の取引金額（売上高）</label>
+              <div class="calc-input"><input type="number" id="ks-sales" min="0" step="100" inputmode="numeric" value="50000"><span class="unit">万円</span></div>
+            </div>
+          </div>
+          <div class="calc-actions">
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fa-solid fa-calculator"></i> 会社の規模を判定する</button>
+          </div>
+        </form>
+        <!-- 判定結果：JavaScriptが動かない環境でも、初期値での判定が読めるように最初から書いておく -->
+        <div class="calc-result" id="kabu-size-result" aria-live="polite">
+          <div class="calc-row"><span class="clabel">会社の規模</span><span class="cval" id="ks-out-size">中会社（L＝0.90）</span></div>
+          <div class="calc-row"><span class="clabel">判定の決め手</span><span class="cval" id="ks-out-basis">取引金額で判定（総資産価額・従業員数だけなら中会社（L＝0.60））</span></div>
+          <div class="calc-row"><span class="clabel">原則的な評価方法</span><span class="cval" id="ks-out-method">類似業種比準価額×0.90＋純資産価額×0.10</span></div>
+        </div>
+      </div>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">判定の方法</h3>
+        <p class="svc-text">従業員数が70人以上なら大会社です。70人未満の会社は、「総資産価額と従業員数」による区分と、「取引金額」による区分のうち、<strong>上位のほうの区分</strong>になります。上の初期値（従業員12人・総資産3億円・取引金額5億円・卸売業や小売・サービス業以外）では、総資産と従業員数では中会社（L＝0.60）ですが、取引金額では中会社（L＝0.90）となるため、中会社（L＝0.90）と判定されます。</p>
+        <h3 class="sub-head">入力のしかた</h3>
+        <ul class="check-list">
+          <li><span class="ttl">数字は、亡くなった日や贈与の日の直前に終わった事業年度のものです</span><span class="desc">総資産は決算書の貸借対照表の資産の合計（帳簿価額）、取引金額はその1年間の売上高です。</span></li>
+          <li><span class="ttl">従業員数には、社長や取締役などの役員は含めません</span><span class="desc">1年間ずっと勤めた週30時間以上の人を1人と数え、それ以外の人は1年間の労働時間の合計を1,800時間で割った数を足します。</span></li>
+          <li><span class="ttl">業種は、売上が最も多い事業で選びます</span></li>
+        </ul>
+        <p class="cf-note">※このツールは会社の規模と原則的な評価方法の判定のみを行います。株価そのものの計算や、特定の評価会社・同族株主以外の株主が取得する場合の判定は行いません。入力した内容は送信・保存されません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 事業承継税制 ============ -->
+  <section class="section section--alt" id="zeisei">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="SUCCESSION" data-reveal>
+        <span class="eyebrow">事業承継税制</span>
+        <h2 class="section-title">事業承継税制（納税猶予）の特例措置と一般措置</h2>
+      </div>
+      <p class="svc-text" data-reveal>後継者が、都道府県知事の認定を受けた非上場会社の株を贈与や相続で取得した場合に、その株にかかる贈与税・相続税の納税を猶予し、後継者が亡くなったときなどに免除する制度です（法人版事業承継税制）。期限のある「特例措置」と、期限のない「一般措置」があります。</p>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>主な違い</th><th>特例措置</th><th>一般措置</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>事前の計画</th><td>特例承継計画の提出が必要（令和9年9月30日まで）</td><td>不要</td></tr>
+          <tr><th>贈与・相続の期限</th><td>令和9年12月31日まで</td><td>なし</td></tr>
+          <tr><th>対象となる株</th><td>議決権のある全株式</td><td>総株式数の3分の2まで</td></tr>
+          <tr><th>猶予される割合</th><td>100%</td><td>相続80%・贈与100%</td></tr>
+          <tr class="is-total"><th>後継者の人数</th><td>最大3人</td><td>1人</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>猶予を受けている間は、税務署へ継続届出書を（最初の5年間は毎年、その後は3年ごとに）提出する必要があります。株を譲渡した場合や会社を解散した場合など、一定の事由に当てはまると猶予が打ち切られ、猶予されていた税額と利子税を納めることになります。使うかどうかは、猶予される税額だけでなく、長く続く手続きや、将来の会社の見通しまで含めて判断することが大切です。</p>
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">参考資料（国税庁 タックスアンサー）</h3>
+        <ul class="ref-list">
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4148.htm" target="_blank" rel="noopener">No.4148 非上場株式等についての相続税の納税猶予及び免除の特例等</a></li>
+          <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4439.htm" target="_blank" rel="noopener">No.4439 非上場株式等についての贈与税の納税猶予及び免除の特例等</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 当事務所の対応 ============ -->
+  <section class="section" id="support">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="SUPPORT" data-reveal>
+        <span class="eyebrow">当事務所の対応</span>
+        <h2 class="section-title">当事務所の対応内容と特徴</h2>
+      </div>
+      <ul class="check-list" data-reveal>
+        <li><span class="ttl">代表税理士が、ご相談から申告まで直接担当します</span><span class="desc">株価の評価も、承継の進め方のご提案も、同じ税理士が行います。</span></li>
+        <li><span class="ttl">相続・贈与のときの非上場株式を評価します</span><span class="desc">決算書・法人税申告書・会社が持つ土地や建物の資料をもとに、評価明細書を作成します。</span></li>
+        <li><span class="ttl">生前に株価を試算し、株価が下がる時期や方法をご提案します</span><span class="desc">役員退職金を支給する時期など、株価が下がるタイミングを確かめて、贈与や譲渡の時期を考えます。</span></li>
+        <li><span class="ttl">事業承継税制の手続きを、計画から猶予期間中まで行います</span><span class="desc">特例承継計画の作成、認定申請、贈与税・相続税の申告、その後の継続届出まで対応します。</span></li>
+        <li><span class="ttl">後継者への株の移し方を設計します</span><span class="desc">贈与・譲渡・持株会社などの方法を比べ、ほかの相続人の遺留分や納税資金まで含めて検討します。</span></li>
+      </ul>
+
+      <div class="svc-block" data-reveal>
+        <h3 class="sub-head">税理士が判断するポイント</h3>
+        <div class="col-table-wrap">
+        <table class="col-table">
+          <thead>
+            <tr><th>見るところ</th><th>考え方</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>今の株価と今後の見込み</th><td>利益や純資産が増えるほど株価は上がります。上がる前に移すか、下がる時期を待つかを考えます</td></tr>
+            <tr><th>後継者とほかの相続人</th><td>株を後継者に集めつつ、ほかの相続人には株以外の財産を渡せるかを確かめます</td></tr>
+            <tr><th>納税資金</th><td>相続税・贈与税を誰が、何から払うかを決めておきます</td></tr>
+            <tr><th>事業承継税制を使うか</th><td>猶予される税額と、長く続く手続き・打ち切りの可能性を比べて判断します</td></tr>
+            <tr class="is-total"><th>株主の状況</th><td>名義だけの株や、親族・元役員が持つ株があれば、承継の前に整理を考えます</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 料金 ============ -->
+  <section class="section section--alt" id="fee">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="FEE" data-reveal>
+        <span class="eyebrow">料金</span>
+        <h2 class="section-title">料金とご相談の方法</h2>
+      </div>
+      <div class="col-table-wrap" data-reveal>
+      <table class="col-table">
+        <thead>
+          <tr><th>ご依頼の内容</th><th>料金（税込）</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>相続税申告での非上場株式の評価</th><td>相続税申告の基本料金に加算 110,000円〜</td></tr>
+          <tr><th>贈与のための株価の評価・生前の株価の試算</th><td>会社の規模や内容により、個別にお見積りします</td></tr>
+          <tr class="is-total"><th>事業承継税制の手続き・株の移し方の設計</th><td>ご相談の内容をうかがったうえで、個別にお見積りします</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="svc-text" data-reveal>贈与税申告は1件55,000円〜（税込）です。料金の詳細は<a href="service-inheritance.html#plans">相続税申告のプラン・料金</a>をご覧ください。初回のご相談（約60分）は無料です。直近の決算書と法人税申告書をお持ちいただければ、会社の規模の区分と、株価のおおよその見通しをお伝えできます。</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="kabu-faq">
+    <div class="container container--narrow">
+      <div class="section-head section-head--left" data-en="Q&amp;A" data-reveal>
+        <span class="eyebrow">よくある質問</span>
+        <h2 class="section-title">非上場株式・事業承継で、よくいただく質問</h2>
+      </div>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>赤字の会社なら、株価は低くなりますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>類似業種比準価額は利益が少ないと低くなりますが、純資産価額は過去に積み上がった利益や土地の含み益があると高いままです。会社の規模によっては純資産価額の割合が大きいため、赤字でも株価があまり下がらないことがあります。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>どんなときに株価が下がりますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>役員退職金を支給した期や、大きな損失が出た期など、利益や純資産が減ると下がることがあります。評価には直前の決算の数字などを使うため、いつ贈与や譲渡をするかの見極めが大切です。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>事業承継税制の特例措置は、今からでも間に合いますか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>特例措置を使うには、令和9年9月30日までに特例承継計画を都道府県知事に提出し、令和9年12月31日までに贈与または相続をする必要があります。計画の作成や認定の準備には時間がかかるため、検討されている方はお早めにご相談ください。期限の後も、一般措置は使えます。</p>
+        </div></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary><span class="q">Q</span><span>株価の試算には、どんな資料が必要ですか？</span></summary>
+        <div class="faq-answer"><span class="a">A</span><div>
+          <p>直近3期分の決算書と法人税申告書（勘定科目内訳明細書を含む）、会社が持つ土地・建物の資料（固定資産税の課税明細書など）、株主名簿をご用意ください。初回のご相談では、お手元の資料の範囲でおおよその見通しをお伝えします。</p>
+        </div></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ 関連コラム（columns.json の tags に jishakabu・seizen が付いた記事を自動表示） ============ -->
+  <section class="section section--alt" id="kabu-columns">
+    <div class="container container--narrow">
+      <aside class="related" aria-labelledby="kabu-columns-head" data-reveal>
+        <h2 class="related-head" id="kabu-columns-head">事業承継・生前の対策に関するコラム</h2>
+        <ul class="related-list">
+          <!-- columns:related tag=jishakabu,seizen -->
+          <li>
+            <a href="column-yuigon.html">
+              <span class="related-meta"><time datetime="2026-07-28">2026.07.28</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">その遺言書、かえってご家族を苦しめるかもしれません　〜税理士が『遺留分と納税資金』を実例で解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-hoken.html">
+              <span class="related-meta"><time datetime="2026-07-26">2026.07.26</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">生命保険を使った相続税対策の基本　〜税理士が『生命保険と相続税』についてわかりやすく解説します〜</span>
+            </a>
+          </li>
+          <li>
+            <a href="column-zoyo.html">
+              <span class="related-meta"><time datetime="2026-02-10">2026.02.10</time><span class="news-cat">相続・相続対策</span></span>
+              <span class="related-title">生前贈与で相続税はいくら減る？　〜税理士が『暦年贈与と相続時精算課税』を具体例で比較します〜</span>
+            </a>
+          </li>
+          <!-- /columns:related -->
+        </ul>
+      </aside>
+      <p class="article-back"><a href="service-inheritance.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 相続税申告・相続対策のページへ戻る</a></p>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-inner" data-reveal>
+      <h2>自社株がいくらになるか、まず確かめてみませんか</h2>
+      <p>直近の決算書をお持ちいただければ、会社の規模の区分と株価のおおよその見通しをお伝えします。<strong class="em-mark">初回のご相談（約60分）は無料</strong>です。</p>
+      <div class="cta-actions">
+        <a class="btn btn-accent btn-lg" href="contact.html"><i class="fa-solid fa-paper-plane"></i>初回無料相談はこちら</a>
+      </div>
+      <p class="cta-phone">お電話でのご相談はこちら<br><a href="tel:029-215-9400"><i class="fa-solid fa-phone"></i> 029-215-9400</a></p>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand-text"><span class="brand-name">日下部税理士事務所</span></span>
+      </a>
+      <p class="footer-desc">茨城県水戸市に根ざした、税理士による提案型の事務所です。</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">メニュー</h2>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">事務所紹介</a></li>
+        <li><a href="services.html">サービス・料金</a></li>
+        <li><a href="column.html">お知らせ・コラム</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">サービス</h2>
+      <ul>
+        <li><a href="service-tax.html">税務・会計顧問</a></li>
+        <li><a href="service-consulting.html">財務コンサルティング</a></li>
+        <li><a href="service-inheritance.html">相続税申告・相続対策</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">事務所情報</h2>
+      <address class="footer-address">
+        〒311-4151<br>
+        茨城県水戸市姫子1丁目820-6<br>
+        ヴィラエスポワールⅠ 1F<br>
+        <a href="tel:029-215-9400">TEL：029-215-9400</a><br>
+        <span>FAX：029-215-9477</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <small>&copy; <span id="year">2026</span> 日下部税理士事務所</small>
+      <small>茨城県水戸市の税理士事務所</small>
+    </div>
+  </div>
+</footer>
+
+<script src="js/kabu-size.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "非上場株式の評価・事業承継",
+  "name": "非上場株式（自社株）の評価・事業承継",
+  "description": "相続・贈与のときの非上場株式の評価、生前の株価の試算と株価が下がる時期や方法の提案、事業承継税制（納税猶予）の手続き、後継者への株の移し方の設計。代表税理士が直接担当。",
+  "provider": {
+    "@type": "AccountingService",
+    "@id": "https://kskac.com/#office",
+    "name": "日下部税理士事務所",
+    "url": "https://kskac.com/"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "茨城県水戸市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県ひたちなか市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県那珂市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県笠間市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県小美玉市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県常陸大宮市"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県茨城町"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県大洗町"
+    },
+    {
+      "@type": "City",
+      "name": "茨城県城里町"
+    },
+    {
+      "@type": "State",
+      "name": "茨城県"
+    }
+  ],
+  "url": "https://kskac.com/inheritance-jishakabu.html",
+  "isRelatedTo": {
+    "@type": "Service",
+    "name": "相続税申告・相続対策",
+    "url": "https://kskac.com/service-inheritance.html"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceCurrency": "JPY",
+      "price": 110000,
+      "description": "相続税申告での非上場株式の評価 110,000円〜（税込・相続税申告の基本料金に加算）",
+      "url": "https://kskac.com/service-inheritance.html#plans"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://kskac.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "サービス・料金",
+      "item": "https://kskac.com/services.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "相続税申告・相続対策",
+      "item": "https://kskac.com/service-inheritance.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "非上場株式の評価・事業承継",
+      "item": "https://kskac.com/inheritance-jishakabu.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "赤字の会社なら、株価は低くなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "類似業種比準価額は利益が少ないと低くなりますが、純資産価額は過去に積み上がった利益や土地の含み益があると高いままです。会社の規模によっては純資産価額の割合が大きいため、赤字でも株価があまり下がらないことがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どんなときに株価が下がりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "役員退職金を支給した期や、大きな損失が出た期など、利益や純資産が減ると下がることがあります。評価には直前の決算の数字などを使うため、いつ贈与や譲渡をするかの見極めが大切です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "事業承継税制の特例措置は、今からでも間に合いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "特例措置を使うには、令和9年9月30日までに特例承継計画を都道府県知事に提出し、令和9年12月31日までに贈与または相続をする必要があります。計画の作成や認定の準備には時間がかかるため、検討されている方はお早めにご相談ください。期限の後も、一般措置は使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "株価の試算には、どんな資料が必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "直近3期分の決算書と法人税申告書（勘定科目内訳明細書を含む）、会社が持つ土地・建物の資料（固定資産税の課税明細書など）、株主名簿をご用意ください。初回のご相談では、お手元の資料の範囲でおおよその見通しをお伝えします。"
+      }
+    }
+  ]
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

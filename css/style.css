@@ -2860,3 +2860,14 @@ a.plan-card:hover .plan-jump i { transform: translateY(3px); }
 .nc-legend { font-size: .82rem; color: var(--color-muted); margin-top: .6rem; }
 .nc-legend span { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; vertical-align: -1px; margin-right: .3rem; }
 .nc-legend .best { background: #fff6d6; border: 1px solid #e6cf7a; margin-left: .4rem; }
+
+/* ===== 非上場株式：会社規模の判定ツール（inheritance-jishakabu.html） ===== */
+.calc-field .calc-label { font-weight: 700; font-size: .92rem; color: var(--color-ink); }
+.kabu-size .seg { flex-wrap: wrap; }
+.kabu-size .seg label { flex: 1 1 8em; }
+.kabu-size .calc-row .clabel { flex: 0 0 auto; }
+.kabu-size .calc-row .cval { white-space: normal; text-align: right; }
+@media (max-width: 600px) {
+  .kabu-size .calc-row { flex-direction: column; gap: .25rem; }
+  .kabu-size .calc-row .cval { text-align: left; }
+}
