@@ -827,6 +827,10 @@ a.news-item:hover::after { color: var(--color-accent); transform: translate(3px,
   padding: .12rem .7rem;
 }
 .news-text { flex: 1 1 16rem; color: var(--color-body); font-size: .96rem; }
+/* 分類ラベルの幅をそろえて、タイトルの書き出し位置を行ごとに一致させる（1行に並ぶ画面幅のみ） */
+@media (min-width: 700px) {
+  .news-item .news-cat { box-sizing: border-box; min-width: 9.6em; text-align: center; }
+}
 
 /* --- CTAバンド --- */
 .cta-band {
